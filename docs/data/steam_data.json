@@ -19,7 +19,7 @@
       "release_date": "2025 年 2 月 26 日",
       "release_date_en": "26 Feb, 2025",
       "metacritic": null,
-      "recommendations": 358536,
+      "recommendations": 358905,
       "platforms": {
         "windows": true,
         "mac": false,
@@ -69,11 +69,11 @@
       ]
     },
     "steamspy": {
-      "ccu": 19553
+      "ccu": 9884
     },
     "reviews": null,
-    "ccu": 19553,
-    "crawled_at": "2026-11-30T03:15:52.347069"
+    "ccu": 9884,
+    "crawled_at": "2026-12-01T10:35:07.452424"
   },
   "Lethal Company": {
     "appid": 1966720,
@@ -95,7 +95,7 @@
       "release_date": "2023 年 10 月 23 日",
       "release_date_en": "23 Oct, 2023",
       "metacritic": null,
-      "recommendations": 412517,
+      "recommendations": 412539,
       "platforms": {
         "windows": true,
         "mac": false,
@@ -135,11 +135,11 @@
       ]
     },
     "steamspy": {
-      "ccu": 4368
+      "ccu": 1094
     },
     "reviews": null,
-    "ccu": 4368,
-    "crawled_at": "2026-11-30T03:16:07.930055"
+    "ccu": 1094,
+    "crawled_at": "2026-12-01T10:35:23.381438"
   },
   "Content Warning": {
     "appid": 2881650,
@@ -165,7 +165,7 @@
       "release_date": "2024 年 4 月 1 日",
       "release_date_en": "1 Apr, 2024",
       "metacritic": null,
-      "recommendations": 73628,
+      "recommendations": 73654,
       "platforms": {
         "windows": true,
         "mac": false,
@@ -205,11 +205,11 @@
       ]
     },
     "steamspy": {
-      "ccu": 791
+      "ccu": 256
     },
     "reviews": null,
-    "ccu": 791,
-    "crawled_at": "2026-11-30T03:16:23.413439"
+    "ccu": 256,
+    "crawled_at": "2026-12-01T10:35:38.867716"
   },
   "FEEDERS": {
     "appid": 4408510,
@@ -271,7 +271,7 @@
     "steamspy": null,
     "reviews": null,
     "ccu": 0,
-    "crawled_at": "2026-11-30T03:16:39.243580"
+    "crawled_at": "2026-12-01T10:35:54.278237"
   },
   "Peak": {
     "appid": 3527290,
@@ -294,7 +294,7 @@
       "release_date": "2025 年 6 月 16 日",
       "release_date_en": "16 Jun, 2025",
       "metacritic": null,
-      "recommendations": 320000,
+      "recommendations": 320259,
       "platforms": {
         "windows": true,
         "mac": false,
@@ -340,11 +340,11 @@
       ]
     },
     "steamspy": {
-      "ccu": 11968
+      "ccu": 5238
     },
     "reviews": null,
-    "ccu": 11968,
-    "crawled_at": "2026-11-30T03:16:54.104719"
+    "ccu": 5238,
+    "crawled_at": "2026-12-01T10:36:09.700328"
   },
   "Phasmophobia": {
     "appid": 739630,
@@ -366,7 +366,7 @@
       "release_date": "2020 年 9 月 18 日",
       "release_date_en": "18 Sep, 2020",
       "metacritic": null,
-      "recommendations": 689017,
+      "recommendations": 689117,
       "platforms": {
         "windows": true,
         "mac": false,
@@ -432,11 +432,11 @@
       ]
     },
     "steamspy": {
-      "ccu": 9999
+      "ccu": 4046
     },
     "reviews": null,
-    "ccu": 9999,
-    "crawled_at": "2026-11-30T03:17:09.230149"
+    "ccu": 4046,
+    "crawled_at": "2026-12-01T10:36:25.340103"
   },
   "驱魔人": {
     "appid": 1929610,
@@ -458,7 +458,7 @@
       "release_date": "2023 年 9 月 25 日",
       "release_date_en": "25 Sep, 2023",
       "metacritic": null,
-      "recommendations": 19298,
+      "recommendations": 19301,
       "platforms": {
         "windows": true,
         "mac": false,
@@ -494,11 +494,11 @@
       ]
     },
     "steamspy": {
-      "ccu": 147
+      "ccu": 43
     },
     "reviews": null,
-    "ccu": 147,
-    "crawled_at": "2026-11-30T03:17:24.278672"
+    "ccu": 43,
+    "crawled_at": "2026-12-01T10:36:40.817363"
   },
   "逃生：试炼": {
     "appid": 1304930,
@@ -520,7 +520,7 @@
       "release_date": "2024 年 3 月 5 日",
       "release_date_en": "5 Mar, 2024",
       "metacritic": null,
-      "recommendations": 106869,
+      "recommendations": 107062,
       "platforms": {
         "windows": true,
         "mac": false,
@@ -562,11 +562,11 @@
       ]
     },
     "steamspy": {
-      "ccu": 4799
+      "ccu": 3835
     },
     "reviews": null,
-    "ccu": 4799,
-    "crawled_at": "2026-11-30T03:17:38.936701"
+    "ccu": 3835,
+    "crawled_at": "2026-12-01T10:36:56.509991"
   },
   "猎杀：对决": {
     "appid": 594650,
@@ -588,7 +588,7 @@
       "release_date": "2019 年 8 月 27 日",
       "release_date_en": "27 Aug, 2019",
       "metacritic": 81,
-      "recommendations": 216537,
+      "recommendations": 216628,
       "platforms": {
         "windows": true,
         "mac": false,
@@ -630,11 +630,11 @@
       ]
     },
     "steamspy": {
-      "ccu": 7553
+      "ccu": 10657
     },
     "reviews": null,
-    "ccu": 7553,
-    "crawled_at": "2026-11-30T03:17:54.390998"
+    "ccu": 10657,
+    "crawled_at": "2026-12-01T10:37:12.015152"
   },
   "NARAKA: BLADEPOINT": {
     "appid": 1203220,
@@ -656,7 +656,7 @@
       "release_date": "2021 年 8 月 11 日",
       "release_date_en": "11 Aug, 2021",
       "metacritic": null,
-      "recommendations": 198164,
+      "recommendations": 198175,
       "platforms": {
         "windows": true,
         "mac": false,
@@ -696,11 +696,11 @@
       ]
     },
     "steamspy": {
-      "ccu": 10388
+      "ccu": 30132
     },
     "reviews": null,
-    "ccu": 10388,
-    "crawled_at": "2026-11-30T03:18:09.730773"
+    "ccu": 30132,
+    "crawled_at": "2026-12-01T10:37:27.356543"
   },
   "灰境行者": {
     "appid": 3978820,
@@ -762,7 +762,7 @@
     "steamspy": null,
     "reviews": null,
     "ccu": 0,
-    "crawled_at": "2026-11-30T03:18:27.670266"
+    "crawled_at": "2026-12-01T10:37:46.246748"
   },
   "Haunted": {
     "appid": 3850670,
@@ -820,7 +820,7 @@
     "steamspy": null,
     "reviews": null,
     "ccu": 0,
-    "crawled_at": "2026-11-30T03:18:46.231065"
+    "crawled_at": "2026-12-01T10:38:05.006780"
   },
   "The Reflection": {
     "appid": 4314340,
@@ -876,7 +876,7 @@
     "steamspy": null,
     "reviews": null,
     "ccu": 0,
-    "crawled_at": "2026-11-30T03:19:01.964977"
+    "crawled_at": "2026-12-01T10:38:20.846062"
   },
   "Radio Decay": {
     "appid": 3956540,
@@ -940,7 +940,7 @@
     "steamspy": null,
     "reviews": null,
     "ccu": 0,
-    "crawled_at": "2026-11-30T03:19:20.324013"
+    "crawled_at": "2026-12-01T10:38:39.599889"
   },
   "In Us": {
     "appid": 4640600,
@@ -1004,7 +1004,7 @@
     "steamspy": null,
     "reviews": null,
     "ccu": 0,
-    "crawled_at": "2026-11-30T03:19:38.563609"
+    "crawled_at": "2026-12-01T10:38:58.160226"
   },
   "狂欢猎杀": {
     "appid": 1181550,
@@ -1027,7 +1027,7 @@
       "release_date": "2026 年 7 月 23 日",
       "release_date_en": "23 Jul, 2026",
       "metacritic": null,
-      "recommendations": 2212,
+      "recommendations": 2213,
       "platforms": {
         "windows": true,
         "mac": false,
@@ -1077,11 +1077,11 @@
       ]
     },
     "steamspy": {
-      "ccu": 70
+      "ccu": 72
     },
     "reviews": null,
-    "ccu": 70,
-    "crawled_at": "2026-11-30T03:19:54.189795"
+    "ccu": 72,
+    "crawled_at": "2026-12-01T10:39:13.971558"
   },
   "月光光心慌慌": {
     "appid": 3219630,
@@ -1099,12 +1099,12 @@
         "IllFonic Publishing",
         "Co-Publisher: Gun Interactive"
       ],
-      "price": "¥ 109.60",
-      "price_en": "¥ 109.60",
+      "price": "¥ 137.00",
+      "price_en": "¥ 137.00",
       "release_date": "2026 年 9 月 8 日",
       "release_date_en": "8 Sep, 2026",
       "metacritic": null,
-      "recommendations": 15801,
+      "recommendations": 15828,
       "platforms": {
         "windows": true,
         "mac": false,
@@ -1148,11 +1148,11 @@
       ]
     },
     "steamspy": {
-      "ccu": 474
+      "ccu": 250
     },
     "reviews": null,
-    "ccu": 474,
-    "crawled_at": "2026-11-30T03:20:09.086650"
+    "ccu": 250,
+    "crawled_at": "2026-12-01T10:39:29.797610"
   },
   "土丘：克苏鲁恶兆": {
     "appid": 2569760,
@@ -1174,7 +1174,7 @@
       "release_date": "2026 年 7 月 15 日",
       "release_date_en": "15 Jul, 2026",
       "metacritic": null,
-      "recommendations": 3451,
+      "recommendations": 3456,
       "platforms": {
         "windows": true,
         "mac": false,
@@ -1232,11 +1232,11 @@
       ]
     },
     "steamspy": {
-      "ccu": 174
+      "ccu": 46
     },
     "reviews": null,
-    "ccu": 174,
-    "crawled_at": "2026-11-30T03:20:24.230974"
+    "ccu": 46,
+    "crawled_at": "2026-12-01T10:39:45.163400"
   },
   "MECCHA CHAMELEON": {
     "appid": 4704690,
@@ -1258,7 +1258,7 @@
       "release_date": "2026 年 6 月 9 日",
       "release_date_en": "9 Jun, 2026",
       "metacritic": null,
-      "recommendations": 103146,
+      "recommendations": 103955,
       "platforms": {
         "windows": true,
         "mac": false,
@@ -1300,11 +1300,11 @@
       ]
     },
     "steamspy": {
-      "ccu": 2400
+      "ccu": 947
     },
     "reviews": null,
-    "ccu": 2400,
-    "crawled_at": "2026-11-30T03:20:39.109013"
+    "ccu": 947,
+    "crawled_at": "2026-12-01T10:40:00.603309"
   },
   "HELLDIVERS 2": {
     "appid": 553850,
@@ -1326,7 +1326,7 @@
       "release_date": "2024 年 2 月 8 日",
       "release_date_en": "8 Feb, 2024",
       "metacritic": null,
-      "recommendations": 860605,
+      "recommendations": 860782,
       "platforms": {
         "windows": true,
         "mac": false,
@@ -1388,11 +1388,11 @@
       ]
     },
     "steamspy": {
-      "ccu": 21235
+      "ccu": 13119
     },
     "reviews": null,
-    "ccu": 21235,
-    "crawled_at": "2026-11-30T03:20:54.427684"
+    "ccu": 13119,
+    "crawled_at": "2026-12-01T10:40:15.831401"
   },
   "Far Far West": {
     "appid": 3124540,
@@ -1414,7 +1414,7 @@
       "release_date": "2026 年 4 月 28 日",
       "release_date_en": "28 Apr, 2026",
       "metacritic": null,
-      "recommendations": 37251,
+      "recommendations": 37406,
       "platforms": {
         "windows": true,
         "mac": false,
@@ -1464,11 +1464,11 @@
       ]
     },
     "steamspy": {
-      "ccu": 1234
+      "ccu": 394
     },
     "reviews": null,
-    "ccu": 1234,
-    "crawled_at": "2026-11-30T03:21:10.397826"
+    "ccu": 394,
+    "crawled_at": "2026-12-01T10:40:31.087488"
   },
   "Burglin' Gnomes": {
     "appid": 3844970,
@@ -1490,7 +1490,7 @@
       "release_date": "2026 年 6 月 10 日",
       "release_date_en": "10 Jun, 2026",
       "metacritic": null,
-      "recommendations": 6206,
+      "recommendations": 6234,
       "platforms": {
         "windows": true,
         "mac": false,
@@ -1526,11 +1526,11 @@
       ]
     },
     "steamspy": {
-      "ccu": 326
+      "ccu": 114
     },
     "reviews": null,
-    "ccu": 326,
-    "crawled_at": "2026-11-30T03:21:25.622709"
+    "ccu": 114,
+    "crawled_at": "2026-12-01T10:40:46.775888"
   },
   "一起开火车2": {
     "appid": 2211170,
@@ -1548,12 +1548,12 @@
         "Indoor Astronaut",
         "Kepler Ghost"
       ],
-      "price": "¥ 46.80",
-      "price_en": "¥ 46.80",
+      "price": "¥ 78.00",
+      "price_en": "¥ 78.00",
       "release_date": "2026 年 6 月 11 日",
       "release_date_en": "11 Jun, 2026",
       "metacritic": null,
-      "recommendations": 2083,
+      "recommendations": 2093,
       "platforms": {
         "windows": true,
         "mac": true,
@@ -1621,11 +1621,11 @@
       ]
     },
     "steamspy": {
-      "ccu": 100
+      "ccu": 74
     },
     "reviews": null,
-    "ccu": 100,
-    "crawled_at": "2026-11-30T03:21:41.034305"
+    "ccu": 74,
+    "crawled_at": "2026-12-01T10:41:02.210335"
   },
   "Lost Castle 2": {
     "appid": 2445690,
@@ -1647,7 +1647,7 @@
       "release_date": "2026 年 6 月 10 日",
       "release_date_en": "10 Jun, 2026",
       "metacritic": 83,
-      "recommendations": 11605,
+      "recommendations": 11630,
       "platforms": {
         "windows": true,
         "mac": false,
@@ -1719,11 +1719,11 @@
       ]
     },
     "steamspy": {
-      "ccu": 699
+      "ccu": 1353
     },
     "reviews": null,
-    "ccu": 699,
-    "crawled_at": "2026-11-30T03:21:56.305213"
+    "ccu": 1353,
+    "crawled_at": "2026-12-01T10:41:17.610470"
   },
   "Deep Rock Galactic": {
     "appid": 548430,
@@ -1745,7 +1745,7 @@
       "release_date": "2020 年 5 月 13 日",
       "release_date_en": "13 May, 2020",
       "metacritic": 85,
-      "recommendations": 307275,
+      "recommendations": 307403,
       "platforms": {
         "windows": true,
         "mac": false,
@@ -1801,11 +1801,11 @@
       ]
     },
     "steamspy": {
-      "ccu": 4758
+      "ccu": 4010
     },
     "reviews": null,
-    "ccu": 4758,
-    "crawled_at": "2026-11-30T03:22:11.385774"
+    "ccu": 4010,
+    "crawled_at": "2026-12-01T10:41:33.132138"
   },
   "Among Us": {
     "appid": 945360,
@@ -1827,7 +1827,7 @@
       "release_date": "2018 年 11 月 16 日",
       "release_date_en": "16 Nov, 2018",
       "metacritic": 85,
-      "recommendations": 665819,
+      "recommendations": 665911,
       "platforms": {
         "windows": true,
         "mac": false,
@@ -1875,11 +1875,11 @@
       ]
     },
     "steamspy": {
-      "ccu": 4927
+      "ccu": 1881
     },
     "reviews": null,
-    "ccu": 4927,
-    "crawled_at": "2026-11-30T03:22:26.535411"
+    "ccu": 1881,
+    "crawled_at": "2026-12-01T10:41:48.185312"
   },
   "Sons Of The Forest": {
     "appid": 1326470,
@@ -1901,7 +1901,7 @@
       "release_date": "2024 年 2 月 22 日",
       "release_date_en": "22 Feb, 2024",
       "metacritic": null,
-      "recommendations": 290709,
+      "recommendations": 290775,
       "platforms": {
         "windows": true,
         "mac": false,
@@ -1949,11 +1949,11 @@
       ]
     },
     "steamspy": {
-      "ccu": 4358
+      "ccu": 3496
     },
     "reviews": null,
-    "ccu": 4358,
-    "crawled_at": "2026-11-30T03:22:41.806756"
+    "ccu": 3496,
+    "crawled_at": "2026-12-01T10:42:03.378457"
   },
   "Risk of Rain 2": {
     "appid": 632360,
@@ -1976,7 +1976,7 @@
       "release_date": "2020 年 8 月 11 日",
       "release_date_en": "11 Aug, 2020",
       "metacritic": 85,
-      "recommendations": 243480,
+      "recommendations": 243561,
       "platforms": {
         "windows": true,
         "mac": false,
@@ -2036,11 +2036,11 @@
       ]
     },
     "steamspy": {
-      "ccu": 9058
+      "ccu": 4819
     },
     "reviews": null,
-    "ccu": 9058,
-    "crawled_at": "2026-11-30T03:22:57.048650"
+    "ccu": 4819,
+    "crawled_at": "2026-12-01T10:42:18.859924"
   },
   "Windblown": {
     "appid": 1911610,
@@ -2063,7 +2063,7 @@
       "release_date": "2024 年 10 月 24 日",
       "release_date_en": "24 Oct, 2024",
       "metacritic": null,
-      "recommendations": 9246,
+      "recommendations": 9252,
       "platforms": {
         "windows": true,
         "mac": false,
@@ -2111,11 +2111,11 @@
       ]
     },
     "steamspy": {
-      "ccu": 128
+      "ccu": 90
     },
     "reviews": null,
-    "ccu": 128,
-    "crawled_at": "2026-11-30T03:23:12.084182"
+    "ccu": 90,
+    "crawled_at": "2026-12-01T10:42:34.291447"
   },
   "青蛙小队": {
     "appid": 3989960,
@@ -2137,7 +2137,7 @@
       "release_date": "2026 年 6 月 11 日",
       "release_date_en": "11 Jun, 2026",
       "metacritic": null,
-      "recommendations": 397,
+      "recommendations": 398,
       "platforms": {
         "windows": true,
         "mac": false,
@@ -2185,11 +2185,11 @@
       ]
     },
     "steamspy": {
-      "ccu": 7
+      "ccu": 3
     },
     "reviews": null,
-    "ccu": 7,
-    "crawled_at": "2026-11-30T03:23:26.864852"
+    "ccu": 3,
+    "crawled_at": "2026-12-01T10:42:50.877562"
   },
   "Garry's Mod": {
     "appid": 4000,
@@ -2211,7 +2211,7 @@
       "release_date": "2006 年 11 月 29 日",
       "release_date_en": "29 Nov, 2006",
       "metacritic": null,
-      "recommendations": 1103846,
+      "recommendations": 1103984,
       "platforms": {
         "windows": true,
         "mac": true,
@@ -2283,11 +2283,11 @@
       ]
     },
     "steamspy": {
-      "ccu": 18867
+      "ccu": 15076
     },
     "reviews": null,
-    "ccu": 18867,
-    "crawled_at": "2026-11-30T03:23:41.752007"
+    "ccu": 15076,
+    "crawled_at": "2026-12-01T10:43:06.274023"
   },
   "Crab Game": {
     "appid": 1782210,
@@ -2347,11 +2347,11 @@
       ]
     },
     "steamspy": {
-      "ccu": 546
+      "ccu": 574
     },
     "reviews": null,
-    "ccu": 546,
-    "crawled_at": "2026-11-30T03:23:56.449026"
+    "ccu": 574,
+    "crawled_at": "2026-12-01T10:43:21.707384"
   },
   "Dead by Daylight": {
     "appid": 381210,
@@ -2373,7 +2373,7 @@
       "release_date": "2016 年 6 月 14 日",
       "release_date_en": "14 Jun, 2016",
       "metacritic": null,
-      "recommendations": 702126,
+      "recommendations": 702380,
       "platforms": {
         "windows": true,
         "mac": false,
@@ -2431,11 +2431,11 @@
       ]
     },
     "steamspy": {
-      "ccu": 40236
+      "ccu": 29931
     },
     "reviews": null,
-    "ccu": 40236,
-    "crawled_at": "2026-11-30T03:24:11.242578"
+    "ccu": 29931,
+    "crawled_at": "2026-12-01T10:43:37.430507"
   },
   "Dear Passengers": {
     "appid": 4534960,
@@ -2491,6 +2491,6 @@
     "steamspy": null,
     "reviews": null,
     "ccu": 0,
-    "crawled_at": "2026-11-30T03:24:29.506078"
+    "crawled_at": "2026-12-01T10:43:56.409953"
   }
 }

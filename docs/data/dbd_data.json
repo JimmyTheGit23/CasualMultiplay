@@ -1,8 +1,8 @@
 {
-  "snapshot_date": "2026-11-30T03:28:03+08:00",
+  "snapshot_date": "2026-12-01T10:47:32+08:00",
   "hero": {
     "name": "黎明杀机",
-    "current_players": 40236,
+    "current_players": 29931,
     "positive_rate": 78.5,
     "reviews_total": 903715,
     "price_label": "¥ 93.75",
@@ -171,6 +171,6 @@
     ]
   },
   "reviews": null,
-  "ccu": 40236,
-  "crawled_at": "2026-11-30T03:28:03.708769"
+  "ccu": 29931,
+  "crawled_at": "2026-12-01T10:47:32.216136"
 }
