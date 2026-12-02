@@ -1,8 +1,8 @@
 {
-  "snapshot_date": "2026-12-01T10:47:32+08:00",
+  "snapshot_date": "2026-12-02T17:32:22+08:00",
   "hero": {
     "name": "黎明杀机",
-    "current_players": 29931,
+    "current_players": 48593,
     "positive_rate": 78.5,
     "reviews_total": 903715,
     "price_label": "¥ 93.75",
@@ -12,6 +12,28 @@
     ]
   },
   "operations": [
+    {
+      "date": "2026-12-01",
+      "timestamp": 1796141010,
+      "title": "10.3.1 | Bugfix Patch",
+      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1850460853004040",
+      "author": "Goblin_BHVR",
+      "feed_label": "Community Announcements",
+      "feed_type": "官方",
+      "is_patch": false,
+      "contents": "ContentNew Survivor Perks:Best Gift Ever:At the start of the trial, you earn 4/5/6 Tokens.The first time you drop an Item of each type, spend 1 Token, then the dropped item is consumed. Then, based on"
+    },
+    {
+      "date": "2026-12-01",
+      "timestamp": 1796115600,
+      "title": "Steam Global Top Sellers for week of 24 Nov — 1 December 2026",
+      "url": "https://steamstore-a.akamaihd.net/news/externalpost/SteamDB/1850460853003699",
+      "author": "SteamDB",
+      "feed_label": "SteamDB",
+      "feed_type": "媒体",
+      "is_patch": false,
+      "contents": "<a href=\"https://steamdb.info/topsellers/2026W49/?utm_source=Steam&utm_medium=Steam&utm_campaign=SteamRSS\"> </a> * <a href=\"https://steamdb.info/app/1091500/charts/?utm_source=Steam&utm_medium=Steam&u"
+    },
     {
       "date": "2026-11-26",
       "timestamp": 1795684145,
@@ -77,28 +99,6 @@
       "feed_type": "官方",
       "is_patch": false,
       "contents": "No need to bleed your wallet dry. Black Friday arrives in The Fog from November 13th, 12PM EST to December 1st, 12PM EST. Save up to 50% on select items while supplies last.Check out the sale here!"
-    },
-    {
-      "date": "2026-11-20",
-      "timestamp": 1795195371,
-      "title": "Dead by Daylight confirms Terrifier changes after its new Killer's PTB debut",
-      "url": "https://steamstore-a.akamaihd.net/news/externalpost/PCGamesN/1849827110433416",
-      "author": "editor@pcgamesn.com",
-      "feed_label": "PCGamesN",
-      "feed_type": "媒体",
-      "is_patch": false,
-      "contents": "Behaviour Interactive confirms The Terrifier changes in Dead by Daylight update 10.3.0, responding to the PTB for new Killer Art the Clown. Read the full story on PCGamesN: <a href=\"https://www.pcgame"
-    },
-    {
-      "date": "2026-11-20",
-      "timestamp": 1795186835,
-      "title": "PTB-to-Live Update | The Terrifier",
-      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1849827110432541",
-      "author": "Donnary21st",
-      "feed_label": "Community Announcements",
-      "feed_type": "官方",
-      "is_patch": false,
-      "contents": "Coming away from the 10.3.0 PTB, we saw how much of a blast you had testing out (and coming face-to-face with) The Terrifier's Bag of Toys! With the release of 10.3.0 right around the corner, we wante"
     }
   ],
   "patches": [
@@ -171,6 +171,6 @@
     ]
   },
   "reviews": null,
-  "ccu": 29931,
-  "crawled_at": "2026-12-01T10:47:32.216136"
+  "ccu": 48593,
+  "crawled_at": "2026-12-02T17:32:22.825866"
 }
