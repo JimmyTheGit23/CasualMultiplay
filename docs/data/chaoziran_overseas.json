@@ -4,10 +4,10 @@
     "source": "Google Play",
     "url": "https://play.google.com/store/apps/details?id=com.game.tombbusters",
     "rating": 4.2,
-    "review_count": 1492,
+    "review_count": 1497,
     "description": "Hilarious Co-op Horror Extraction",
     "category": "FAMILY",
-    "crawled_at": "2026-12-07 03:27"
+    "crawled_at": "2026-12-08 07:42"
   },
   "google_play_reviews": [
     {
@@ -37,34 +37,16 @@
       "title": "okay VR horror games are no joke.",
       "video_id": "d7IZlnLTdww",
       "url": "https://www.youtube.com/watch?v=d7IZlnLTdww",
-      "views": "879,167 views",
+      "views": "880,511 views",
       "channel": "daukey",
       "published": "2y ago",
       "duration": "24:33"
     },
     {
-      "title": "Tomb Busters - Nogla Won't Stay Away From Me!",
-      "video_id": "EnuSSZ8nN4I",
-      "url": "https://www.youtube.com/watch?v=EnuSSZ8nN4I",
-      "views": "519,655 views",
-      "channel": "VanossGaming",
-      "published": "6mo ago",
-      "duration": "27:18"
-    },
-    {
-      "title": "Don't get caught! Steal the treasure from this dangerous place!【 Paranormal Squad 】",
-      "video_id": "uf49EB_S4rc",
-      "url": "https://www.youtube.com/watch?v=uf49EB_S4rc",
-      "views": "315,731 views",
-      "channel": "ちろぴの",
-      "published": "5mo ago",
-      "duration": "32:10"
-    },
-    {
       "title": "THIS MOBILE LETHAL-LIKE IS ACTUALLY HILARIOUS!!! | Tomb Busters (w/ Kyle & Squirrel)",
       "video_id": "O_JjLJQdGh0",
       "url": "https://www.youtube.com/watch?v=O_JjLJQdGh0",
-      "views": "438,548 views",
+      "views": "438,605 views",
       "channel": "CaRtOoNz",
       "published": "5mo ago",
       "duration": "1:26:18"
@@ -73,7 +55,7 @@
       "title": "Tomb Busters | Launch Gameplay Trailer",
       "video_id": "SozbL_ez72Y",
       "url": "https://www.youtube.com/watch?v=SozbL_ez72Y",
-      "views": "428,919 views",
+      "views": "428,936 views",
       "channel": "Tomb Busters",
       "published": "6mo ago",
       "duration": "0:56"
@@ -82,7 +64,7 @@
       "title": "Three Idiots VS Funniest New Horror Game",
       "video_id": "m6ENmCcWhBc",
       "url": "https://www.youtube.com/watch?v=m6ENmCcWhBc",
-      "views": "197,366 views",
+      "views": "197,638 views",
       "channel": "SeeReax",
       "published": "6mo ago",
       "duration": "43:39"
@@ -91,25 +73,25 @@
       "title": "Goofy Gang Explores SCARY TOMBS... (Tomb Busters)",
       "video_id": "l9WdUDC67bY",
       "url": "https://www.youtube.com/watch?v=l9WdUDC67bY",
-      "views": "196,665 views",
+      "views": "196,891 views",
       "channel": "Goofy Gang",
-      "published": "5mo ago",
+      "published": "6mo ago",
       "duration": "20:27"
     },
     {
       "title": "We Explored Cursed Tombs!",
       "video_id": "vJXmp4iKiD0",
       "url": "https://www.youtube.com/watch?v=vJXmp4iKiD0",
-      "views": "155,125 views",
+      "views": "155,470 views",
       "channel": "daukeytoo",
-      "published": "5mo ago",
+      "published": "6mo ago",
       "duration": "26:47"
     },
     {
       "title": "MARCEL KNOWS HIS FRIENDS TOO WELL!",
       "video_id": "QPOYv5LH884",
       "url": "https://www.youtube.com/watch?v=QPOYv5LH884",
-      "views": "226,671 views",
+      "views": "226,690 views",
       "channel": "Terroriser",
       "published": "5mo ago",
       "duration": "23:43"
@@ -118,10 +100,28 @@
       "title": "Three Idiots vs Monster Game",
       "video_id": "aLCnmer5Kcs",
       "url": "https://www.youtube.com/watch?v=aLCnmer5Kcs",
-      "views": "122,249 views",
+      "views": "122,296 views",
       "channel": "Rhymestyle",
       "published": "6mo ago",
       "duration": "24:34"
+    },
+    {
+      "title": "Three Idiots VS Tomb Busters",
+      "video_id": "vkWatJzT3U0",
+      "url": "https://www.youtube.com/watch?v=vkWatJzT3U0",
+      "views": "113,262 views",
+      "channel": "DotoDoya",
+      "published": "6mo ago",
+      "duration": "21:44"
+    },
+    {
+      "title": "Tomb Busters Moments That Shouldn’t Have Been Uploaded on Juneteenth",
+      "video_id": "HOjmTX0rmbw",
+      "url": "https://www.youtube.com/watch?v=HOjmTX0rmbw",
+      "views": "118,565 views",
+      "channel": "WILDCAT",
+      "published": "5mo ago",
+      "duration": "17:32"
     }
   ],
   "official_news_en": [],
@@ -136,7 +136,7 @@
     "us": {
       "name": "美国",
       "rating": 4.57,
-      "rating_count": 1097,
+      "rating_count": 1098,
       "current_version": "1.34.29",
       "price": "Free",
       "genre": "Games"
@@ -144,7 +144,7 @@
     "jp": {
       "name": "日本",
       "rating": 4.44,
-      "rating_count": 3281,
+      "rating_count": 3284,
       "current_version": "1.34.29",
       "price": "無料",
       "genre": "Games"
@@ -215,6 +215,6 @@
       "rating_count": 0
     }
   },
-  "crawled_at": "2026-12-07T03:27:58.263142",
-  "crawled_date": "2026-12-07"
+  "crawled_at": "2026-12-08T07:43:16.286986",
+  "crawled_date": "2026-12-08"
 }
