@@ -1,8 +1,8 @@
 {
-  "snapshot_date": "2026-12-08T07:41:49+08:00",
+  "snapshot_date": "2026-12-09T06:45:51+08:00",
   "hero": {
     "name": "黎明杀机",
-    "current_players": 27260,
+    "current_players": 33628,
     "positive_rate": 78.5,
     "reviews_total": 903715,
     "price_label": "¥ 37.50",
@@ -12,6 +12,17 @@
     ]
   },
   "operations": [
+    {
+      "date": "2026-12-08",
+      "timestamp": 1796745646,
+      "title": "10.3.2 | Bugfix Patch",
+      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567591880",
+      "author": "Goblin_BHVR",
+      "feed_label": "Community Announcements",
+      "feed_type": "官方",
+      "is_patch": false,
+      "contents": "ContentKiller UpdatesThe TerrifierReduced Bag of Toys cooldown to 8s. (was 10s)Reduced the maximum Deadliness cap for Toys to 5 points. (was 6 points)Endurance now protects Survivors from damage but n"
+    },
     {
       "date": "2026-12-03",
       "timestamp": 1796287295,
@@ -88,17 +99,6 @@
       "feed_type": "官方",
       "is_patch": false,
       "contents": "ContentNew Killer: The TerrifierPOWER: BAG OF TOYS Hold the Ability Button to open the Bag of Toys and choose from 2 Toys. New Toys are randomly available each time the bag is opened. Closing the bag "
-    },
-    {
-      "date": "2026-11-20",
-      "timestamp": 1795215020,
-      "title": "Клоун Арт доберётся до Dead by Daylight - представлен трейлер кроссовера с \"Ужасающим\"",
-      "url": "https://steamstore-a.akamaihd.net/news/externalpost/PlayGround.ru - официальная группа/1849827110434155",
-      "author": "",
-      "feed_label": "PlayGround.ru - официальная группа",
-      "feed_type": "媒体",
-      "is_patch": false,
-      "contents": "Студия Behaviour Interactive представила новый трейлер Dead by Daylight, посвящённый предстоящему кроссоверу с хоррор-франшизой «Ужасающий» (Terrifier). Тематический контент появится в асимметричном м"
     }
   ],
   "patches": [],
@@ -139,7 +139,7 @@
     "name_en": "Dead by Daylight",
     "short_description": "10年恐惧相伴。10年的惊吓与刺激体验。10年的残暴献祭与惊险逃脱。 永久困于邪恶的幻境之中，即使死亡也无法逃脱，这是一场需要勇气和智慧的较量，四名意志坚定的逃生者在残忍对局中面对嗜血杀手。选择一方，进入多人非对称竞技游戏世界，获得最佳恐怖游戏体验。",
     "short_description_en": "10 years of horror. 10 years of jump scares and close calls. 10 years of brutal sacrifices and thrilling escapes. Trapped forever in a realm of eldritch evil where even death is not an escape, four determined Survivors face a bloodthirsty Killer in a vicious game of nerve and wits.",
-    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/381210/c5cf48bd5676caa7e505ef7e552598d2a01effcd/header_alt_assets_11.jpg?t=1796321605",
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/381210/header.jpg?t=1796752952",
     "developers": [
       "Behaviour Interactive Inc."
     ],
@@ -159,6 +159,6 @@
     ]
   },
   "reviews": null,
-  "ccu": 27260,
-  "crawled_at": "2026-12-08T07:41:49.128478"
+  "ccu": 33628,
+  "crawled_at": "2026-12-09T06:45:51.869502"
 }
