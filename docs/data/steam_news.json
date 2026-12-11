@@ -249,7 +249,7 @@
       "is_official": true,
       "contents": "Hey hey semibots! Here is yet another small update with some fixes for our latest content update! NEW CHANGES FIXES NEW Museum of Human Art - Added a new room! CHANGES Item Pocket C.A.R.T. - No longer"
     },
-    "crawled_at": "2026-12-10T10:29:02.045435"
+    "crawled_at": "2026-12-11T11:41:54.075328"
   },
   "Lethal Company": {
     "appid": 1966720,
@@ -501,7 +501,7 @@
       "is_official": true,
       "contents": "Hello, long time no see! Version 80 is out in beta for you to test. You can access it by opting into the public beta branch for Lethal Company on Steam. V80 brings a complete rework of March's exterio"
     },
-    "crawled_at": "2026-12-10T10:29:03.193600"
+    "crawled_at": "2026-12-11T11:41:55.216916"
   },
   "Phasmophobia": {
     "appid": 739630,
@@ -753,7 +753,7 @@
       "is_official": true,
       "contents": "Ghost Hunters, we have deployed a fix for Steam that addresses an issue that caused a black screen for users with Eye Adaptation enabled. This was related to a compatibility issue with graphics cards "
     },
-    "crawled_at": "2026-12-10T10:29:04.406889"
+    "crawled_at": "2026-12-11T11:41:56.396428"
   },
   "Content Warning": {
     "appid": 2881650,
@@ -1005,7 +1005,7 @@
       "is_official": true,
       "contents": "Hello Spööktubers! Thank you for your patience as we're fixing bugs on all platforms.Here's a new patch fixing some stuff!For those of you wondering when crossplay between Switch 1 & 2 and other platf"
     },
-    "crawled_at": "2026-12-10T10:29:05.476126"
+    "crawled_at": "2026-12-11T11:41:57.494543"
   },
   "FEEDERS": {
     "appid": 4408510,
@@ -1256,7 +1256,7 @@
       "is_official": true,
       "contents": "Gave the HUD a fresh redesign. New look across the board — the status bars (Health, Stamina, Radiation) and the bottom belt all got reworked. Same info, cleaner read. More guns coming with new solo ex"
     },
-    "crawled_at": "2026-12-10T10:29:06.619547"
+    "crawled_at": "2026-12-11T11:41:58.643727"
   },
   "NARAKA: BLADEPOINT": {
     "appid": 1203220,
@@ -1497,12 +1497,45 @@
       "contents": "Dear players,NARAKA: BLADEPOINT is committed to creating a fair and healthy competitive environment. We have not only used new anti-cheat technologies, but also established special cheat-reporting rew"
     },
     "latest_patch": null,
-    "crawled_at": "2026-12-10T10:29:07.919472"
+    "crawled_at": "2026-12-11T11:41:59.799051"
   },
   "Dead by Daylight": {
     "appid": 381210,
     "all": [
       {
+        "date": "2026-12-10",
+        "datetime": "2026-12-10T18:51:00",
+        "title": "В Dead by Daylight вышла коллекция по «Скуби-Ду»",
+        "url": "https://steamstore-a.akamaihd.net/news/externalpost/PlayGround.ru - официальная группа/1851729137115969",
+        "author": "",
+        "feed_label": "PlayGround.ru - официальная группа",
+        "is_patch": false,
+        "is_official": false,
+        "contents": "Для асимметричного хоррора Dead by Daylight вышла коллекция по мотивам «Скуби-Ду». Она переносит команду Mystery Inc. в Туман. В коллекцию вошли очень редкие костюмы для Феликса Рихтера, Кейт Денсон, "
+      },
+      {
+        "date": "2026-12-10",
+        "datetime": "2026-12-10T18:18:27",
+        "title": "В Dead by Daylight появилась коллекция скинов по мотивам Scooby-Doo",
+        "url": "https://steamstore-a.akamaihd.net/news/externalpost/PlayGround.ru - официальная группа/1851729137115801",
+        "author": "",
+        "feed_label": "PlayGround.ru - официальная группа",
+        "is_patch": false,
+        "is_official": false,
+        "contents": "В Dead by Daylight вышла коллекция скинов выживших Dead by Daylight x Scooby-Doo. Она позволяет собрать всю банду из мультсериала и стоит 1080 аурических клеток. Анонс состоялся в июне на трансляции к"
+      },
+      {
+        "date": "2026-12-10",
+        "datetime": "2026-12-10T16:03:39",
+        "title": "Live Balance Update | December 10, 2026",
+        "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137115177",
+        "author": "Goblin_BHVR",
+        "feed_label": "Community Announcements",
+        "is_patch": true,
+        "is_official": true,
+        "contents": "It’s time once again to activate the Backend Tunables system, albeit with a slightly new name for the updates themselves; say hello to Live Balance Updates! This time, we're tackling a few different a"
+      },
+      {
         "date": "2026-12-08",
         "datetime": "2026-12-08T16:00:46",
         "title": "10.3.2 | Bugfix Patch",
@@ -1578,43 +1611,44 @@
         "is_patch": false,
         "is_official": false,
         "contents": "Создатели асимметричного хоррора Dead by Daylight выпустили дополнение Terrifier: оно добавляет Арта Клоуна, выжившую Сиенну Шоу, новую карту и косметические предметы. Икона инди-хорроров Арт Клоун ст"
-      },
-      {
-        "date": "2026-11-24",
-        "datetime": "2026-11-24T17:01:39",
-        "title": "10.3.0 | Terrifier Patch Notes",
-        "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1849827110447019",
-        "author": "rblanchard_bhvr",
-        "feed_label": "Community Announcements",
-        "is_patch": false,
-        "is_official": true,
-        "contents": "ContentNew Killer: The TerrifierPOWER: BAG OF TOYS Hold the Ability Button to open the Bag of Toys and choose from 2 Toys. New Toys are randomly available each time the bag is opened. Closing the bag "
-      },
-      {
-        "date": "2026-11-20",
-        "datetime": "2026-11-20T22:50:20",
-        "title": "Клоун Арт доберётся до Dead by Daylight - представлен трейлер кроссовера с \"Ужасающим\"",
-        "url": "https://steamstore-a.akamaihd.net/news/externalpost/PlayGround.ru - официальная группа/1849827110434155",
-        "author": "",
-        "feed_label": "PlayGround.ru - официальная группа",
-        "is_patch": false,
-        "is_official": false,
-        "contents": "Студия Behaviour Interactive представила новый трейлер Dead by Daylight, посвящённый предстоящему кроссоверу с хоррор-франшизой «Ужасающий» (Terrifier). Тематический контент появится в асимметричном м"
-      },
-      {
-        "date": "2026-11-20",
-        "datetime": "2026-11-20T20:01:03",
-        "title": "Black Friday Arrives in The Fog",
-        "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1849827110433575",
-        "author": "rblanchard_bhvr",
-        "feed_label": "Community Announcements",
-        "is_patch": false,
-        "is_official": true,
-        "contents": "No need to bleed your wallet dry. Black Friday arrives in The Fog from November 13th, 12PM EST to December 1st, 12PM EST. Save up to 50% on select items while supplies last.Check out the sale here!"
       }
     ],
-    "patches": [],
+    "patches": [
+      {
+        "date": "2026-12-10",
+        "datetime": "2026-12-10T16:03:39",
+        "title": "Live Balance Update | December 10, 2026",
+        "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137115177",
+        "author": "Goblin_BHVR",
+        "feed_label": "Community Announcements",
+        "is_patch": true,
+        "is_official": true,
+        "contents": "It’s time once again to activate the Backend Tunables system, albeit with a slightly new name for the updates themselves; say hello to Live Balance Updates! This time, we're tackling a few different a"
+      }
+    ],
     "announcements": [
+      {
+        "date": "2026-12-10",
+        "datetime": "2026-12-10T18:51:00",
+        "title": "В Dead by Daylight вышла коллекция по «Скуби-Ду»",
+        "url": "https://steamstore-a.akamaihd.net/news/externalpost/PlayGround.ru - официальная группа/1851729137115969",
+        "author": "",
+        "feed_label": "PlayGround.ru - официальная группа",
+        "is_patch": false,
+        "is_official": false,
+        "contents": "Для асимметричного хоррора Dead by Daylight вышла коллекция по мотивам «Скуби-Ду». Она переносит команду Mystery Inc. в Туман. В коллекцию вошли очень редкие костюмы для Феликса Рихтера, Кейт Денсон, "
+      },
+      {
+        "date": "2026-12-10",
+        "datetime": "2026-12-10T18:18:27",
+        "title": "В Dead by Daylight появилась коллекция скинов по мотивам Scooby-Doo",
+        "url": "https://steamstore-a.akamaihd.net/news/externalpost/PlayGround.ru - официальная группа/1851729137115801",
+        "author": "",
+        "feed_label": "PlayGround.ru - официальная группа",
+        "is_patch": false,
+        "is_official": false,
+        "contents": "В Dead by Daylight вышла коллекция скинов выживших Dead by Daylight x Scooby-Doo. Она позволяет собрать всю банду из мультсериала и стоит 1080 аурических клеток. Анонс состоялся в июне на трансляции к"
+      },
       {
         "date": "2026-12-08",
         "datetime": "2026-12-08T16:00:46",
@@ -1691,53 +1725,30 @@
         "is_patch": false,
         "is_official": false,
         "contents": "Создатели асимметричного хоррора Dead by Daylight выпустили дополнение Terrifier: оно добавляет Арта Клоуна, выжившую Сиенну Шоу, новую карту и косметические предметы. Икона инди-хорроров Арт Клоун ст"
-      },
-      {
-        "date": "2026-11-24",
-        "datetime": "2026-11-24T17:01:39",
-        "title": "10.3.0 | Terrifier Patch Notes",
-        "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1849827110447019",
-        "author": "rblanchard_bhvr",
-        "feed_label": "Community Announcements",
-        "is_patch": false,
-        "is_official": true,
-        "contents": "ContentNew Killer: The TerrifierPOWER: BAG OF TOYS Hold the Ability Button to open the Bag of Toys and choose from 2 Toys. New Toys are randomly available each time the bag is opened. Closing the bag "
-      },
-      {
-        "date": "2026-11-20",
-        "datetime": "2026-11-20T22:50:20",
-        "title": "Клоун Арт доберётся до Dead by Daylight - представлен трейлер кроссовера с \"Ужасающим\"",
-        "url": "https://steamstore-a.akamaihd.net/news/externalpost/PlayGround.ru - официальная группа/1849827110434155",
-        "author": "",
-        "feed_label": "PlayGround.ru - официальная группа",
-        "is_patch": false,
-        "is_official": false,
-        "contents": "Студия Behaviour Interactive представила новый трейлер Dead by Daylight, посвящённый предстоящему кроссоверу с хоррор-франшизой «Ужасающий» (Terrifier). Тематический контент появится в асимметричном м"
-      },
-      {
-        "date": "2026-11-20",
-        "datetime": "2026-11-20T20:01:03",
-        "title": "Black Friday Arrives in The Fog",
-        "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1849827110433575",
-        "author": "rblanchard_bhvr",
-        "feed_label": "Community Announcements",
-        "is_patch": false,
-        "is_official": true,
-        "contents": "No need to bleed your wallet dry. Black Friday arrives in The Fog from November 13th, 12PM EST to December 1st, 12PM EST. Save up to 50% on select items while supplies last.Check out the sale here!"
       }
     ],
     "latest": {
-      "date": "2026-12-08",
-      "datetime": "2026-12-08T16:00:46",
-      "title": "10.3.2 | Bugfix Patch",
-      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567591880",
+      "date": "2026-12-10",
+      "datetime": "2026-12-10T18:51:00",
+      "title": "В Dead by Daylight вышла коллекция по «Скуби-Ду»",
+      "url": "https://steamstore-a.akamaihd.net/news/externalpost/PlayGround.ru - официальная группа/1851729137115969",
+      "author": "",
+      "feed_label": "PlayGround.ru - официальная группа",
+      "is_patch": false,
+      "is_official": false,
+      "contents": "Для асимметричного хоррора Dead by Daylight вышла коллекция по мотивам «Скуби-Ду». Она переносит команду Mystery Inc. в Туман. В коллекцию вошли очень редкие костюмы для Феликса Рихтера, Кейт Денсон, "
+    },
+    "latest_patch": {
+      "date": "2026-12-10",
+      "datetime": "2026-12-10T16:03:39",
+      "title": "Live Balance Update | December 10, 2026",
+      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137115177",
       "author": "Goblin_BHVR",
       "feed_label": "Community Announcements",
-      "is_patch": false,
+      "is_patch": true,
       "is_official": true,
-      "contents": "ContentKiller UpdatesThe TerrifierReduced Bag of Toys cooldown to 8s. (was 10s)Reduced the maximum Deadliness cap for Toys to 5 points. (was 6 points)Endurance now protects Survivors from damage but n"
+      "contents": "It’s time once again to activate the Backend Tunables system, albeit with a slightly new name for the updates themselves; say hello to Live Balance Updates! This time, we're tackling a few different a"
     },
-    "latest_patch": null,
-    "crawled_at": "2026-12-10T10:29:09.006371"
+    "crawled_at": "2026-12-11T11:42:00.984615"
   }
 }
