@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "fetched_at": "2026-12-13T17:39:24.616438+08:00",
+    "fetched_at": "2026-12-14T18:04:36.037004+08:00",
     "total_developers": 43
   },
   "developers": {
@@ -514,9 +514,9 @@
           "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2661270/header.jpg?t=1712678426"
         },
         {
-          "appid": "1089270",
-          "name": "Dead by Daylight - Ghost Face®",
-          "release_date": "2019 年 6 月 18 日",
+          "appid": "3103150",
+          "name": "Dead by Daylight - Castlevania Chapter",
+          "release_date": "2024 年 8 月 27 日",
           "type": "dlc",
           "developers": [
             "Behaviour Interactive Inc."
@@ -524,7 +524,7 @@
           "publishers": [
             "Behaviour Interactive Inc."
           ],
-          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1089270/header.jpg?t=1682024598"
+          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3103150/header.jpg?t=1740003609"
         }
       ],
       "is_first_game": true,
@@ -538,18 +538,17 @@
       "sampled_apps": 3,
       "apps": [
         {
-          "appid": "2885690",
-          "name": "Masters of Light",
+          "appid": "3453900",
+          "name": "Micromega",
           "release_date": "即将推出",
           "type": "game",
           "developers": [
-            "COVEN",
-            "ALBYON"
+            "COVEN"
           ],
           "publishers": [
             "COVEN"
           ],
-          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2885690/header.jpg?t=1788833746"
+          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3453900/c976ff0948a19d56cc33f2739edb3aaeb499086a/header.jpg?t=1795778655"
         },
         {
           "appid": "2979480",
@@ -567,17 +566,18 @@
           "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2979480/header.jpg?t=1716480242"
         },
         {
-          "appid": "3453900",
-          "name": "Micromega",
+          "appid": "2885690",
+          "name": "Masters of Light",
           "release_date": "即将推出",
           "type": "game",
           "developers": [
-            "COVEN"
+            "COVEN",
+            "ALBYON"
           ],
           "publishers": [
             "COVEN"
           ],
-          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3453900/c976ff0948a19d56cc33f2739edb3aaeb499086a/header.jpg?t=1795778655"
+          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2885690/header.jpg?t=1788833746"
         }
       ],
       "is_first_game": false,
@@ -710,6 +710,17 @@
           "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5308200/52368004771e24cb1ec6b91b11048303f9288446/header.jpg?t=1796824825"
         },
         {
+          "appid": "4733620",
+          "name": "Hunt: Showdown 1896 - Bound by Blood",
+          "release_date": "2026 年 10 月 7 日",
+          "type": "dlc",
+          "developers": [
+            "Crytek"
+          ],
+          "publishers": [],
+          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4733620/bed2b016e576fed36dfb89c2871c8cf57306e59d/header.jpg?t=1791443673"
+        },
+        {
           "appid": "2096610",
           "name": "Crysis 3 Remastered",
           "release_date": "2022 年 11 月 17 日",
@@ -722,17 +733,6 @@
             "Crytek"
           ],
           "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2096610/ca8cc5ee7d4ce7a8fda5b050a9827aa117768b86/header.jpg?t=1783415156"
-        },
-        {
-          "appid": "4733620",
-          "name": "Hunt: Showdown 1896 - Bound by Blood",
-          "release_date": "2026 年 10 月 7 日",
-          "type": "dlc",
-          "developers": [
-            "Crytek"
-          ],
-          "publishers": [],
-          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4733620/bed2b016e576fed36dfb89c2871c8cf57306e59d/header.jpg?t=1791443673"
         },
         {
           "appid": "2096600",
@@ -775,19 +775,6 @@
           "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3204800/header.jpg?t=1782896565"
         },
         {
-          "appid": "4556010",
-          "name": "Hunt: Showdown 1896 - It Takes a Rogue",
-          "release_date": "2026 年 6 月 10 日",
-          "type": "dlc",
-          "developers": [
-            "Crytek"
-          ],
-          "publishers": [
-            "Crytek"
-          ],
-          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4556010/b9cfe71099dcfd4c3a73516a746d3627f19a52f5/header.jpg?t=1782896554"
-        },
-        {
           "appid": "2133640",
           "name": "畏惧死神",
           "release_date": "2022 年 10 月 25 日",
@@ -801,9 +788,9 @@
           "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2133640/header.jpg?t=1782896761"
         },
         {
-          "appid": "3713770",
-          "name": "Hunt: Showdown 1896 - Cry of the Caged Bird",
-          "release_date": "2025 年 10 月 20 日",
+          "appid": "4556010",
+          "name": "Hunt: Showdown 1896 - It Takes a Rogue",
+          "release_date": "2026 年 6 月 10 日",
           "type": "dlc",
           "developers": [
             "Crytek"
@@ -811,7 +798,20 @@
           "publishers": [
             "Crytek"
           ],
-          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3713770/e09fac03147dd1dafd7ecf2d14bf8f513cc607d5/header.jpg?t=1782896562"
+          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4556010/b9cfe71099dcfd4c3a73516a746d3627f19a52f5/header.jpg?t=1782896554"
+        },
+        {
+          "appid": "4730770",
+          "name": "Hunt: Showdown 1896 - Sage of Joseon",
+          "release_date": "2026 年 9 月 9 日",
+          "type": "dlc",
+          "developers": [
+            "Crytek"
+          ],
+          "publishers": [
+            "Crytek"
+          ],
+          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4730770/baddb5933a47e0eb213862c6b686b7f8f432c11f/header.jpg?t=1788958812"
         }
       ],
       "is_first_game": false,
@@ -1070,19 +1070,6 @@
           "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4000/header.jpg?t=1796661749"
         },
         {
-          "appid": "1670430",
-          "name": "Rust - Voice Props Pack",
-          "release_date": "2021 年 7 月 1 日",
-          "type": "dlc",
-          "developers": [
-            "Facepunch Studios"
-          ],
-          "publishers": [
-            "Facepunch Studios"
-          ],
-          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1670430/header.jpg?t=1733417297"
-        },
-        {
           "appid": "3891560",
           "name": "Rust - Warhammer 40,000 Pack",
           "release_date": "2025 年 10 月 23 日",
@@ -1094,6 +1081,19 @@
             "Facepunch Studios"
           ],
           "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3891560/3833382bd430c09e294d1b5a894bce46eaf12d87/header.jpg?t=1761238974"
+        },
+        {
+          "appid": "1670430",
+          "name": "Rust - Voice Props Pack",
+          "release_date": "2021 年 7 月 1 日",
+          "type": "dlc",
+          "developers": [
+            "Facepunch Studios"
+          ],
+          "publishers": [
+            "Facepunch Studios"
+          ],
+          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1670430/header.jpg?t=1733417297"
         },
         {
           "appid": "1353060",
@@ -1222,19 +1222,6 @@
           "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4207920/ee3bf223248b86021ea3c100bb19b87440444df3/header.jpg?t=1796375490"
         },
         {
-          "appid": "4207910",
-          "name": "深岩银河 - 古迹奇兵皮肤包",
-          "release_date": "2026 年 1 月 29 日",
-          "type": "dlc",
-          "developers": [
-            "Ghost Ship Games"
-          ],
-          "publishers": [
-            "Coffee Stain Publishing"
-          ],
-          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4207910/6c299e8f9abe93d41c906f3334df312350cc917a/header.jpg?t=1772707081"
-        },
-        {
           "appid": "3481460",
           "name": "深岩银河 - 碎颅者皮肤包",
           "release_date": "2025 年 2 月 27 日",
@@ -1248,9 +1235,9 @@
           "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3481460/header.jpg?t=1772707056"
         },
         {
-          "appid": "2291670",
-          "name": "深岩银河 - 支持者二号升级包",
-          "release_date": "2023 年 3 月 2 日",
+          "appid": "4207910",
+          "name": "深岩银河 - 古迹奇兵皮肤包",
+          "release_date": "2026 年 1 月 29 日",
           "type": "dlc",
           "developers": [
             "Ghost Ship Games"
@@ -1258,7 +1245,7 @@
           "publishers": [
             "Coffee Stain Publishing"
           ],
-          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2291670/header.jpg?t=1740397993"
+          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4207910/6c299e8f9abe93d41c906f3334df312350cc917a/header.jpg?t=1772707081"
         },
         {
           "appid": "2934390",
@@ -1272,6 +1259,19 @@
             "Coffee Stain Publishing"
           ],
           "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2934390/header.jpg?t=1772707065"
+        },
+        {
+          "appid": "2291670",
+          "name": "深岩银河 - 支持者二号升级包",
+          "release_date": "2023 年 3 月 2 日",
+          "type": "dlc",
+          "developers": [
+            "Ghost Ship Games"
+          ],
+          "publishers": [
+            "Coffee Stain Publishing"
+          ],
+          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2291670/header.jpg?t=1740397993"
         },
         {
           "appid": "1283090",
@@ -1438,8 +1438,8 @@
     },
     "Hunter Studio": {
       "name": "Hunter Studio",
-      "total_apps_on_steam": 6,
-      "sampled_apps": 6,
+      "total_apps_on_steam": 7,
+      "sampled_apps": 7,
       "apps": [
         {
           "appid": "2445690",
@@ -1519,6 +1519,19 @@
             "Neon Doctrine"
           ],
           "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1072910/header_schinese.jpg?t=1723617949"
+        },
+        {
+          "appid": "5532790",
+          "name": "失落城堡2：武器扩展包 - 铁拳与利爪",
+          "release_date": "2026 年 12 月 14 日",
+          "type": "dlc",
+          "developers": [
+            "Hunter Studio"
+          ],
+          "publishers": [
+            "Hunter Studio"
+          ],
+          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5532790/da293f39fe4ea17f6f68aac1677ae351eeaea3f0/header_schinese.jpg?t=1797214280"
         }
       ],
       "is_first_game": false,
@@ -1587,19 +1600,6 @@
           "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5366000/a8b54dfaa41dce9abb42904483ccdce0bcb0879b/header.jpg?t=1793124438"
         },
         {
-          "appid": "5365980",
-          "name": "Halloween 5: The Revenge of Michael Myers",
-          "release_date": "2026 年 10 月 27 日",
-          "type": "dlc",
-          "developers": [
-            "IllFonic"
-          ],
-          "publishers": [
-            "IllFonic Publishing"
-          ],
-          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5365980/a3fc9cc62bafb0e1b39a8ea33e67d5256e1b885b/header.jpg?t=1793124433"
-        },
-        {
           "appid": "4686720",
           "name": "万圣节：数字豪华版升级",
           "release_date": "2026 年 9 月 8 日",
@@ -1612,6 +1612,19 @@
             "Co-Publisher: Gun Interactive"
           ],
           "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4686720/74c63ee871abdcc3b17045bb215aff60846be0a2/header.jpg?t=1790014138"
+        },
+        {
+          "appid": "5365980",
+          "name": "Halloween 5: The Revenge of Michael Myers",
+          "release_date": "2026 年 10 月 27 日",
+          "type": "dlc",
+          "developers": [
+            "IllFonic"
+          ],
+          "publishers": [
+            "IllFonic Publishing"
+          ],
+          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5365980/a3fc9cc62bafb0e1b39a8ea33e67d5256e1b885b/header.jpg?t=1793124433"
         },
         {
           "appid": "1556100",
@@ -2092,19 +2105,6 @@
           "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4795130/6e6035602c463b416c873d6a62ce8f0fd2baa499/header_schinese.jpg?t=1781197829"
         },
         {
-          "appid": "5219690",
-          "name": "Crack Surgeons 🍑",
-          "release_date": "即将宣布",
-          "type": "game",
-          "developers": [
-            "Panic Stations"
-          ],
-          "publishers": [
-            "Panic Stations"
-          ],
-          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5219690/af54401c435a7b5d49eb462e7da845627e2a2134/header.jpg?t=1792497825"
-        },
-        {
           "appid": "4311530",
           "name": "Very Safe Dino Park 🦖",
           "release_date": "2027 年第一季度",
@@ -2116,6 +2116,19 @@
             "Panic Stations"
           ],
           "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4311530/6b6790234154984d56694e3c22c9f2ba7b96e6ea/header.jpg?t=1796662991"
+        },
+        {
+          "appid": "5219690",
+          "name": "Crack Surgeons 🍑",
+          "release_date": "即将宣布",
+          "type": "game",
+          "developers": [
+            "Panic Stations"
+          ],
+          "publishers": [
+            "Panic Stations"
+          ],
+          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5219690/af54401c435a7b5d49eb462e7da845627e2a2134/header.jpg?t=1792497825"
         }
       ],
       "is_first_game": false,
@@ -2475,19 +2488,6 @@
           "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3369390/header.jpg?t=1745404760"
         },
         {
-          "appid": "3103750",
-          "name": "PENGUIN HOTEL -Chapter 1-",
-          "release_date": "2024 年 10 月 31 日",
-          "type": "game",
-          "developers": [
-            "lemorion_1224"
-          ],
-          "publishers": [
-            "lemorion_1224"
-          ],
-          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3103750/header.jpg?t=1743589869"
-        },
-        {
           "appid": "3435600",
           "name": "PEXIT 8",
           "release_date": "2025 年 2 月 10 日",
@@ -2499,6 +2499,19 @@
             "lemorion_1224"
           ],
           "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3435600/header.jpg?t=1740992585"
+        },
+        {
+          "appid": "3103750",
+          "name": "PENGUIN HOTEL -Chapter 1-",
+          "release_date": "2024 年 10 月 31 日",
+          "type": "game",
+          "developers": [
+            "lemorion_1224"
+          ],
+          "publishers": [
+            "lemorion_1224"
+          ],
+          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3103750/header.jpg?t=1743589869"
         },
         {
           "appid": "3369400",
