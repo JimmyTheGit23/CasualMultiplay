@@ -1,8 +1,8 @@
 {
-  "snapshot_date": "2026-12-14T10:08:05+08:00",
+  "snapshot_date": "2026-12-15T16:10:58+08:00",
   "hero": {
     "name": "黎明杀机",
-    "current_players": 27622,
+    "current_players": 47849,
     "positive_rate": 78.5,
     "reviews_total": 903715,
     "price_label": "¥ 37.50",
@@ -12,6 +12,17 @@
     ]
   },
   "operations": [
+    {
+      "date": "2026-12-15",
+      "timestamp": 1797325200,
+      "title": "Steam Global Top Sellers for week of 8 Dec — 15 December 2026",
+      "url": "https://steamstore-a.akamaihd.net/news/externalpost/SteamDB/1851729137133696",
+      "author": "SteamDB",
+      "feed_label": "SteamDB",
+      "feed_type": "媒体",
+      "is_patch": false,
+      "contents": "<a href=\"https://steamdb.info/topsellers/2026W51/?utm_source=Steam&utm_medium=Steam&utm_campaign=SteamRSS\"> </a> * <a href=\"https://steamdb.info/app/4150720/charts/?utm_source=Steam&utm_medium=Steam&u"
+    },
     {
       "date": "2026-12-10",
       "timestamp": 1796928660,
@@ -88,17 +99,6 @@
       "feed_type": "媒体",
       "is_patch": false,
       "contents": "Обновленный образ популярной выжившей Фэн Мин, представленный студией Behaviour Interactive на выставке WePlay в Китае, вызвал волну возмущения в сообществе асимметричного хоррора Dead by Daylight. Вм"
-    },
-    {
-      "date": "2026-11-24",
-      "timestamp": 1795555220,
-      "title": "The Terrifier Chapter is now available on Steam!",
-      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1849827110447868",
-      "author": "linda_bhvr",
-      "feed_label": "Community Announcements",
-      "feed_type": "官方",
-      "is_patch": false,
-      "contents": "Dead by Daylight: Terrifier brings horror icons The Terrifier and Sienna Shaw into The Fog alongside a new original Map, Hartshorne Mall. Purchasing this add-on unlocks the Art Crispies Cereal charm a"
     }
   ],
   "patches": [
@@ -171,6 +171,6 @@
     ]
   },
   "reviews": null,
-  "ccu": 27622,
-  "crawled_at": "2026-12-14T10:08:05.004675"
+  "ccu": 47849,
+  "crawled_at": "2026-12-15T16:10:58.228560"
 }

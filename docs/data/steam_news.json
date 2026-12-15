@@ -249,7 +249,7 @@
       "is_official": true,
       "contents": "Hey hey semibots! Here is yet another small update with some fixes for our latest content update! NEW CHANGES FIXES NEW Museum of Human Art - Added a new room! CHANGES Item Pocket C.A.R.T. - No longer"
     },
-    "crawled_at": "2026-12-14T10:09:41.679984"
+    "crawled_at": "2026-12-15T16:12:35.225912"
   },
   "Lethal Company": {
     "appid": 1966720,
@@ -501,7 +501,7 @@
       "is_official": true,
       "contents": "Hello, long time no see! Version 80 is out in beta for you to test. You can access it by opting into the public beta branch for Lethal Company on Steam. V80 brings a complete rework of March's exterio"
     },
-    "crawled_at": "2026-12-14T10:09:42.969145"
+    "crawled_at": "2026-12-15T16:12:36.385262"
   },
   "Phasmophobia": {
     "appid": 739630,
@@ -753,7 +753,7 @@
       "is_official": true,
       "contents": "Ghost Hunters, we have deployed a fix for Steam that addresses an issue that caused a black screen for users with Eye Adaptation enabled. This was related to a compatibility issue with graphics cards "
     },
-    "crawled_at": "2026-12-14T10:09:44.141339"
+    "crawled_at": "2026-12-15T16:12:37.479151"
   },
   "Content Warning": {
     "appid": 2881650,
@@ -1005,7 +1005,7 @@
       "is_official": true,
       "contents": "Hello Spööktubers! Thank you for your patience as we're fixing bugs on all platforms.Here's a new patch fixing some stuff!For those of you wondering when crossplay between Switch 1 & 2 and other platf"
     },
-    "crawled_at": "2026-12-14T10:09:45.463071"
+    "crawled_at": "2026-12-15T16:12:38.567808"
   },
   "FEEDERS": {
     "appid": 4408510,
@@ -1256,15 +1256,26 @@
       "is_official": true,
       "contents": "Gave the HUD a fresh redesign. New look across the board — the status bars (Health, Stamina, Radiation) and the bottom belt all got reworked. Same info, cleaner read. More guns coming with new solo ex"
     },
-    "crawled_at": "2026-12-14T10:09:46.662055"
+    "crawled_at": "2026-12-15T16:12:39.689610"
   },
   "NARAKA: BLADEPOINT": {
     "appid": 1203220,
     "all": [
       {
+        "date": "2026-12-15",
+        "datetime": "2026-12-15T11:38:51",
+        "title": "NARAKA: BLADEPOINT Banned Players List December 15th",
+        "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137133184",
+        "author": "Yeeeeee",
+        "feed_label": "Community Announcements",
+        "is_patch": false,
+        "is_official": true,
+        "contents": "Dear players,NARAKA: BLADEPOINT is committed to creating a fair and healthy competitive environment. We have not only used new anti-cheat technologies, but also established special cheat-reporting rew"
+      },
+      {
         "date": "2026-12-08",
         "datetime": "2026-12-08T13:22:04",
-        "title": "NARAKA: BLADEPOINT Banned Players List Decmber 8st",
+        "title": "NARAKA: BLADEPOINT Banned Players List December 8th",
         "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567591250",
         "author": "Yeeeeee",
         "feed_label": "Community Announcements",
@@ -1286,7 +1297,7 @@
       {
         "date": "2026-12-01",
         "datetime": "2026-12-01T10:48:54",
-        "title": "NARAKA: BLADEPOINT Banned Players List Decmber 1st",
+        "title": "NARAKA: BLADEPOINT Banned Players List December 1st",
         "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1850460853002899",
         "author": "Yeeeeee",
         "feed_label": "Community Announcements",
@@ -1359,25 +1370,25 @@
         "is_patch": false,
         "is_official": true,
         "contents": "Dear players,NARAKA: BLADEPOINT is committed to creating a fair and healthy competitive environment. We have not only used new anti-cheat technologies, but also established special cheat-reporting rew"
-      },
-      {
-        "date": "2026-11-04",
-        "datetime": "2026-11-04T15:40:35",
-        "title": "NARAKA: BLADEPOINT Update – November 5th, 2026",
-        "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1848557880479637",
-        "author": "Yeeeeee",
-        "feed_label": "Community Announcements",
-        "is_patch": false,
-        "is_official": true,
-        "contents": "Dear players,The servers of NARAKA： BLADEPOINT will be suspended for maintenance from Nov 4th, 2026 23：00 (UTC) to Nov 5th, 2026 04：00 (UTC). We suggest you log out in advance and enter the game again"
       }
     ],
     "patches": [],
     "announcements": [
       {
+        "date": "2026-12-15",
+        "datetime": "2026-12-15T11:38:51",
+        "title": "NARAKA: BLADEPOINT Banned Players List December 15th",
+        "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137133184",
+        "author": "Yeeeeee",
+        "feed_label": "Community Announcements",
+        "is_patch": false,
+        "is_official": true,
+        "contents": "Dear players,NARAKA: BLADEPOINT is committed to creating a fair and healthy competitive environment. We have not only used new anti-cheat technologies, but also established special cheat-reporting rew"
+      },
+      {
         "date": "2026-12-08",
         "datetime": "2026-12-08T13:22:04",
-        "title": "NARAKA: BLADEPOINT Banned Players List Decmber 8st",
+        "title": "NARAKA: BLADEPOINT Banned Players List December 8th",
         "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567591250",
         "author": "Yeeeeee",
         "feed_label": "Community Announcements",
@@ -1399,7 +1410,7 @@
       {
         "date": "2026-12-01",
         "datetime": "2026-12-01T10:48:54",
-        "title": "NARAKA: BLADEPOINT Banned Players List Decmber 1st",
+        "title": "NARAKA: BLADEPOINT Banned Players List December 1st",
         "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1850460853002899",
         "author": "Yeeeeee",
         "feed_label": "Community Announcements",
@@ -1472,24 +1483,13 @@
         "is_patch": false,
         "is_official": true,
         "contents": "Dear players,NARAKA: BLADEPOINT is committed to creating a fair and healthy competitive environment. We have not only used new anti-cheat technologies, but also established special cheat-reporting rew"
-      },
-      {
-        "date": "2026-11-04",
-        "datetime": "2026-11-04T15:40:35",
-        "title": "NARAKA: BLADEPOINT Update – November 5th, 2026",
-        "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1848557880479637",
-        "author": "Yeeeeee",
-        "feed_label": "Community Announcements",
-        "is_patch": false,
-        "is_official": true,
-        "contents": "Dear players,The servers of NARAKA： BLADEPOINT will be suspended for maintenance from Nov 4th, 2026 23：00 (UTC) to Nov 5th, 2026 04：00 (UTC). We suggest you log out in advance and enter the game again"
       }
     ],
     "latest": {
-      "date": "2026-12-08",
-      "datetime": "2026-12-08T13:22:04",
-      "title": "NARAKA: BLADEPOINT Banned Players List Decmber 8st",
-      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567591250",
+      "date": "2026-12-15",
+      "datetime": "2026-12-15T11:38:51",
+      "title": "NARAKA: BLADEPOINT Banned Players List December 15th",
+      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137133184",
       "author": "Yeeeeee",
       "feed_label": "Community Announcements",
       "is_patch": false,
@@ -1497,11 +1497,22 @@
       "contents": "Dear players,NARAKA: BLADEPOINT is committed to creating a fair and healthy competitive environment. We have not only used new anti-cheat technologies, but also established special cheat-reporting rew"
     },
     "latest_patch": null,
-    "crawled_at": "2026-12-14T10:09:47.790017"
+    "crawled_at": "2026-12-15T16:12:40.774062"
   },
   "Dead by Daylight": {
     "appid": 381210,
     "all": [
+      {
+        "date": "2026-12-15",
+        "datetime": "2026-12-15T09:00:00",
+        "title": "Steam Global Top Sellers for week of 8 Dec — 15 December 2026",
+        "url": "https://steamstore-a.akamaihd.net/news/externalpost/SteamDB/1851729137133696",
+        "author": "SteamDB",
+        "feed_label": "SteamDB",
+        "is_patch": false,
+        "is_official": false,
+        "contents": "<a href=\"https://steamdb.info/topsellers/2026W51/?utm_source=Steam&utm_medium=Steam&utm_campaign=SteamRSS\"> </a> * <a href=\"https://steamdb.info/app/4150720/charts/?utm_source=Steam&utm_medium=Steam&u"
+      },
       {
         "date": "2026-12-10",
         "datetime": "2026-12-10T18:51:00",
@@ -1600,17 +1611,6 @@
         "is_patch": false,
         "is_official": true,
         "contents": "Dead by Daylight: Terrifier brings horror icons The Terrifier and Sienna Shaw into The Fog alongside a new original Map, Hartshorne Mall. Purchasing this add-on unlocks the Art Crispies Cereal charm a"
-      },
-      {
-        "date": "2026-11-24",
-        "datetime": "2026-11-24T17:50:50",
-        "title": "Для Dead by Daylight вышло дополнение Terrifier с Клоуно Артом",
-        "url": "https://steamstore-a.akamaihd.net/news/externalpost/PlayGround.ru - официальная группа/1849827110447355",
-        "author": "",
-        "feed_label": "PlayGround.ru - официальная группа",
-        "is_patch": false,
-        "is_official": false,
-        "contents": "Создатели асимметричного хоррора Dead by Daylight выпустили дополнение Terrifier: оно добавляет Арта Клоуна, выжившую Сиенну Шоу, новую карту и косметические предметы. Икона инди-хорроров Арт Клоун ст"
       }
     ],
     "patches": [
@@ -1628,6 +1628,17 @@
     ],
     "announcements": [
       {
+        "date": "2026-12-15",
+        "datetime": "2026-12-15T09:00:00",
+        "title": "Steam Global Top Sellers for week of 8 Dec — 15 December 2026",
+        "url": "https://steamstore-a.akamaihd.net/news/externalpost/SteamDB/1851729137133696",
+        "author": "SteamDB",
+        "feed_label": "SteamDB",
+        "is_patch": false,
+        "is_official": false,
+        "contents": "<a href=\"https://steamdb.info/topsellers/2026W51/?utm_source=Steam&utm_medium=Steam&utm_campaign=SteamRSS\"> </a> * <a href=\"https://steamdb.info/app/4150720/charts/?utm_source=Steam&utm_medium=Steam&u"
+      },
+      {
         "date": "2026-12-10",
         "datetime": "2026-12-10T18:51:00",
         "title": "В Dead by Daylight вышла коллекция по «Скуби-Ду»",
@@ -1714,29 +1725,18 @@
         "is_patch": false,
         "is_official": true,
         "contents": "Dead by Daylight: Terrifier brings horror icons The Terrifier and Sienna Shaw into The Fog alongside a new original Map, Hartshorne Mall. Purchasing this add-on unlocks the Art Crispies Cereal charm a"
-      },
-      {
-        "date": "2026-11-24",
-        "datetime": "2026-11-24T17:50:50",
-        "title": "Для Dead by Daylight вышло дополнение Terrifier с Клоуно Артом",
-        "url": "https://steamstore-a.akamaihd.net/news/externalpost/PlayGround.ru - официальная группа/1849827110447355",
-        "author": "",
-        "feed_label": "PlayGround.ru - официальная группа",
-        "is_patch": false,
-        "is_official": false,
-        "contents": "Создатели асимметричного хоррора Dead by Daylight выпустили дополнение Terrifier: оно добавляет Арта Клоуна, выжившую Сиенну Шоу, новую карту и косметические предметы. Икона инди-хорроров Арт Клоун ст"
       }
     ],
     "latest": {
-      "date": "2026-12-10",
-      "datetime": "2026-12-10T18:51:00",
-      "title": "В Dead by Daylight вышла коллекция по «Скуби-Ду»",
-      "url": "https://steamstore-a.akamaihd.net/news/externalpost/PlayGround.ru - официальная группа/1851729137115969",
-      "author": "",
-      "feed_label": "PlayGround.ru - официальная группа",
+      "date": "2026-12-15",
+      "datetime": "2026-12-15T09:00:00",
+      "title": "Steam Global Top Sellers for week of 8 Dec — 15 December 2026",
+      "url": "https://steamstore-a.akamaihd.net/news/externalpost/SteamDB/1851729137133696",
+      "author": "SteamDB",
+      "feed_label": "SteamDB",
       "is_patch": false,
       "is_official": false,
-      "contents": "Для асимметричного хоррора Dead by Daylight вышла коллекция по мотивам «Скуби-Ду». Она переносит команду Mystery Inc. в Туман. В коллекцию вошли очень редкие костюмы для Феликса Рихтера, Кейт Денсон, "
+      "contents": "<a href=\"https://steamdb.info/topsellers/2026W51/?utm_source=Steam&utm_medium=Steam&utm_campaign=SteamRSS\"> </a> * <a href=\"https://steamdb.info/app/4150720/charts/?utm_source=Steam&utm_medium=Steam&u"
     },
     "latest_patch": {
       "date": "2026-12-10",
@@ -1749,6 +1749,6 @@
       "is_official": true,
       "contents": "It’s time once again to activate the Backend Tunables system, albeit with a slightly new name for the updates themselves; say hello to Live Balance Updates! This time, we're tackling a few different a"
     },
-    "crawled_at": "2026-12-14T10:09:49.173218"
+    "crawled_at": "2026-12-15T16:12:42.039661"
   }
 }
