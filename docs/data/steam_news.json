@@ -3,6 +3,17 @@
     "appid": 3241660,
     "all": [
       {
+        "date": "2026-12-16",
+        "datetime": "2026-12-16T13:22:21",
+        "title": "FINAL DEVLOG OF THE YEAR!",
+        "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463724606",
+        "author": "semiwork",
+        "feed_label": "Community Announcements",
+        "is_patch": false,
+        "is_official": true,
+        "contents": "Hey hey semibots! It is time for the final devlog of the year, which you can gaze upon here: If you prefer reading, here are the key takeaways: THE ROAD TO R.E.P.O. 1.0 Our original aim was to get R.E"
+      },
+      {
         "date": "2026-11-27",
         "datetime": "2026-11-27T12:50:18",
         "title": "DEVLOG TIME!",
@@ -100,17 +111,6 @@
         "is_patch": true,
         "is_official": true,
         "contents": "Hey hey semibots! Here is yet another small update with some fixes and balancing! CHANGES BALANCING FIXES CHANGES Item Melee Weapons - Handling now properly scales with strength and should feel firmer"
-      },
-      {
-        "date": "2026-05-15",
-        "datetime": "2026-05-15T13:50:06",
-        "title": "R.E.P.O. v0.4.3",
-        "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1832700592792065",
-        "author": "Axel",
-        "feed_label": "Community Announcements",
-        "is_patch": true,
-        "is_official": true,
-        "contents": "Hey hey semibots! Here is yet another small update with some fixes and balancing! CHANGES BALANCING FIXES CHANGES Shopkeeper - When disabled, ruckus tracking is now capped so they won’t wake up too an"
       }
     ],
     "patches": [
@@ -168,20 +168,20 @@
         "is_patch": true,
         "is_official": true,
         "contents": "Hey hey semibots! Here is yet another small update with some fixes and balancing! CHANGES BALANCING FIXES CHANGES Item Melee Weapons - Handling now properly scales with strength and should feel firmer"
-      },
-      {
-        "date": "2026-05-15",
-        "datetime": "2026-05-15T13:50:06",
-        "title": "R.E.P.O. v0.4.3",
-        "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1832700592792065",
-        "author": "Axel",
-        "feed_label": "Community Announcements",
-        "is_patch": true,
-        "is_official": true,
-        "contents": "Hey hey semibots! Here is yet another small update with some fixes and balancing! CHANGES BALANCING FIXES CHANGES Shopkeeper - When disabled, ruckus tracking is now capped so they won’t wake up too an"
       }
     ],
     "announcements": [
+      {
+        "date": "2026-12-16",
+        "datetime": "2026-12-16T13:22:21",
+        "title": "FINAL DEVLOG OF THE YEAR!",
+        "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463724606",
+        "author": "semiwork",
+        "feed_label": "Community Announcements",
+        "is_patch": false,
+        "is_official": true,
+        "contents": "Hey hey semibots! It is time for the final devlog of the year, which you can gaze upon here: If you prefer reading, here are the key takeaways: THE ROAD TO R.E.P.O. 1.0 Our original aim was to get R.E"
+      },
       {
         "date": "2026-11-27",
         "datetime": "2026-11-27T12:50:18",
@@ -228,15 +228,15 @@
       }
     ],
     "latest": {
-      "date": "2026-11-27",
-      "datetime": "2026-11-27T12:50:18",
-      "title": "DEVLOG TIME!",
-      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1850460852989500",
+      "date": "2026-12-16",
+      "datetime": "2026-12-16T13:22:21",
+      "title": "FINAL DEVLOG OF THE YEAR!",
+      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463724606",
       "author": "semiwork",
       "feed_label": "Community Announcements",
       "is_patch": false,
       "is_official": true,
-      "contents": "Hey hey semibots! We’re so happy seeing all of you enjoying The Sunstone Update! And now, it is once again time for a devlog, which you can check out here: If you prefer reading, here are the key take"
+      "contents": "Hey hey semibots! It is time for the final devlog of the year, which you can gaze upon here: If you prefer reading, here are the key takeaways: THE ROAD TO R.E.P.O. 1.0 Our original aim was to get R.E"
     },
     "latest_patch": {
       "date": "2026-11-25",
@@ -249,7 +249,7 @@
       "is_official": true,
       "contents": "Hey hey semibots! Here is yet another small update with some fixes for our latest content update! NEW CHANGES FIXES NEW Museum of Human Art - Added a new room! CHANGES Item Pocket C.A.R.T. - No longer"
     },
-    "crawled_at": "2026-12-16T09:58:24.365469"
+    "crawled_at": "2026-12-17T02:24:39.697001"
   },
   "Lethal Company": {
     "appid": 1966720,
@@ -501,7 +501,7 @@
       "is_official": true,
       "contents": "Hello, long time no see! Version 80 is out in beta for you to test. You can access it by opting into the public beta branch for Lethal Company on Steam. V80 brings a complete rework of March's exterio"
     },
-    "crawled_at": "2026-12-16T09:58:25.508852"
+    "crawled_at": "2026-12-17T02:24:40.978300"
   },
   "Phasmophobia": {
     "appid": 739630,
@@ -753,7 +753,7 @@
       "is_official": true,
       "contents": "Ghost Hunters, we have deployed a fix for Steam that addresses an issue that caused a black screen for users with Eye Adaptation enabled. This was related to a compatibility issue with graphics cards "
     },
-    "crawled_at": "2026-12-16T09:58:26.638114"
+    "crawled_at": "2026-12-17T02:24:42.278229"
   },
   "Content Warning": {
     "appid": 2881650,
@@ -1005,7 +1005,7 @@
       "is_official": true,
       "contents": "Hello Spööktubers! Thank you for your patience as we're fixing bugs on all platforms.Here's a new patch fixing some stuff!For those of you wondering when crossplay between Switch 1 & 2 and other platf"
     },
-    "crawled_at": "2026-12-16T09:58:27.795905"
+    "crawled_at": "2026-12-17T02:24:43.503924"
   },
   "FEEDERS": {
     "appid": 4408510,
@@ -1256,7 +1256,7 @@
       "is_official": true,
       "contents": "Gave the HUD a fresh redesign. New look across the board — the status bars (Health, Stamina, Radiation) and the bottom belt all got reworked. Same info, cleaner read. More guns coming with new solo ex"
     },
-    "crawled_at": "2026-12-16T09:58:29.031573"
+    "crawled_at": "2026-12-17T02:24:44.790183"
   },
   "NARAKA: BLADEPOINT": {
     "appid": 1203220,
@@ -1497,7 +1497,7 @@
       "contents": "Dear players,NARAKA: BLADEPOINT is committed to creating a fair and healthy competitive environment. We have not only used new anti-cheat technologies, but also established special cheat-reporting rew"
     },
     "latest_patch": null,
-    "crawled_at": "2026-12-16T09:58:30.245191"
+    "crawled_at": "2026-12-17T02:24:46.639681"
   },
   "Dead by Daylight": {
     "appid": 381210,
@@ -1749,6 +1749,6 @@
       "is_official": true,
       "contents": "It’s time once again to activate the Backend Tunables system, albeit with a slightly new name for the updates themselves; say hello to Live Balance Updates! This time, we're tackling a few different a"
     },
-    "crawled_at": "2026-12-16T09:58:31.385557"
+    "crawled_at": "2026-12-17T02:24:47.944357"
   }
 }

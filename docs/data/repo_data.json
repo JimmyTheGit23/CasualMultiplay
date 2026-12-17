@@ -1,5 +1,5 @@
 {
-  "snapshot_date": "2026-12-16T09:56:55.468152+00:00",
+  "snapshot_date": "2026-12-17T02:23:02.882143+00:00",
   "hero": {
     "title": "R.E.P.O.",
     "title_en": "R.E.P.O.",
@@ -8,6 +8,16 @@
     "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3241660/62177765c05399116f0453fe1177b00ceed698c4/header_alt_assets_3.jpg?t=1796910897"
   },
   "operations": [
+    {
+      "date": "2026-12-16",
+      "timestamp": 1797427341,
+      "title": "FINAL DEVLOG OF THE YEAR!",
+      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463724606",
+      "source": "官方",
+      "type_zh": "公告",
+      "type_en": "Announcement",
+      "contents": "Hey hey semibots! It is time for the final devlog of the year, which you can gaze upon here: If you prefer reading, here are the key takeaways: THE ROAD TO R.E.P.O. 1.0 Our original aim was to get R.E.P.O. out of Early Access as a complete finished game during 2026, but this won’t be possible (as yo"
+    },
     {
       "date": "2026-11-27",
       "timestamp": 1795783818,
@@ -147,16 +157,6 @@
       "type_zh": "DLC/皮肤",
       "type_en": "DLC/Skin",
       "contents": "Hey hey semibots! And now, for the FINAL DEVLOG before the update launches on May 7th, we’re giving you a rundown of the cosmetics so that you’re well prepared and ready! Check out the Devlog here: If you prefer reading, here are the key takeaways: COSMETICS With the upcoming update, you’ll be able "
-    },
-    {
-      "date": "2026-04-24",
-      "timestamp": 1777039470,
-      "title": "Revealing UPDATE RELEASE DATE with MAGIC!",
-      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1830797770236271",
-      "source": "官方",
-      "type_zh": "版本更新",
-      "type_en": "Patch",
-      "contents": "Hey hey semibots! It’s devlog time and we can finally reveal the release date for the Cosmetics Update! We are also showcasing some powerful magic for you all! Check out the Devlog here: If you prefer reading, here are the key takeaways: UPDATE RELEASE DATE The Cosmetics Update will arrive on May 7t"
     }
   ],
   "patches": [
@@ -259,16 +259,6 @@
       "type_zh": "版本更新",
       "type_en": "Patch",
       "contents": "Hey hey semibots! Our third major update is now live, The Cosmetic Update! Hope you guys have fun with all the new content, and please share your fresh outfits! ❤️ NEW CHANGES BALANCING FIXES NEW Cosmetics - Over 500 cosmetic parts to unlock and express yourself with! Find boxes in the world and ext"
-    },
-    {
-      "date": "2026-04-24",
-      "timestamp": 1777039470,
-      "title": "Revealing UPDATE RELEASE DATE with MAGIC!",
-      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1830797770236271",
-      "source": "官方",
-      "type_zh": "版本更新",
-      "type_en": "Patch",
-      "contents": "Hey hey semibots! It’s devlog time and we can finally reveal the release date for the Cosmetics Update! We are also showcasing some powerful magic for you all! Check out the Devlog here: If you prefer reading, here are the key takeaways: UPDATE RELEASE DATE The Cosmetics Update will arrive on May 7t"
     }
   ],
   "trends": [
@@ -305,6 +295,6 @@
     "is_free": false
   },
   "reviews": null,
-  "ccu": 8933,
-  "crawled_at": "2026-12-16T09:56:55.468152+00:00"
+  "ccu": 15423,
+  "crawled_at": "2026-12-17T02:23:02.882143+00:00"
 }
