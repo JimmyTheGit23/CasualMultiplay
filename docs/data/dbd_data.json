@@ -1,8 +1,8 @@
 {
-  "snapshot_date": "2026-12-17T02:23:02+08:00",
+  "snapshot_date": "2026-12-18T01:32:53+08:00",
   "hero": {
     "name": "黎明杀机",
-    "current_players": 37919,
+    "current_players": 35632,
     "positive_rate": 78.5,
     "reviews_total": 903715,
     "price_label": "¥ 37.50",
@@ -103,6 +103,17 @@
   ],
   "patches": [
     {
+      "date": "2026-12-17",
+      "timestamp": 1797519766,
+      "title": "Live Balance Update | December 17, 2026",
+      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463730017",
+      "author": "Goblin_BHVR",
+      "feed_label": "Community Announcements",
+      "feed_type": "官方",
+      "is_patch": true,
+      "contents": "As the end of the year approaches, we wanted to leave you with one more Live Balance treat. Building on last week's changes, a combination of internal Killer data and your feedback (seriously, thank y"
+    },
+    {
       "date": "2026-12-10",
       "timestamp": 1796918619,
       "title": "Live Balance Update | December 10, 2026",
@@ -171,6 +182,6 @@
     ]
   },
   "reviews": null,
-  "ccu": 37919,
-  "crawled_at": "2026-12-17T02:23:02.830795"
+  "ccu": 35632,
+  "crawled_at": "2026-12-18T01:32:53.884273"
 }

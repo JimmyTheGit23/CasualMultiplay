@@ -19,7 +19,7 @@
       "release_date": "2025 年 2 月 26 日",
       "release_date_en": "26 Feb, 2025",
       "metacritic": null,
-      "recommendations": 360545,
+      "recommendations": 360666,
       "platforms": {
         "windows": true,
         "mac": false,
@@ -69,11 +69,11 @@
       ]
     },
     "steamspy": {
-      "ccu": 14973
+      "ccu": 13386
     },
     "reviews": null,
-    "ccu": 14973,
-    "crawled_at": "2026-12-17T02:09:19.975592"
+    "ccu": 13386,
+    "crawled_at": "2026-12-18T01:19:39.576639"
   },
   "Lethal Company": {
     "appid": 1966720,
@@ -95,7 +95,7 @@
       "release_date": "2023 年 10 月 23 日",
       "release_date_en": "23 Oct, 2023",
       "metacritic": null,
-      "recommendations": 412670,
+      "recommendations": 412677,
       "platforms": {
         "windows": true,
         "mac": false,
@@ -135,11 +135,11 @@
       ]
     },
     "steamspy": {
-      "ccu": 3398
+      "ccu": 2812
     },
     "reviews": null,
-    "ccu": 3398,
-    "crawled_at": "2026-12-17T02:09:37.260202"
+    "ccu": 2812,
+    "crawled_at": "2026-12-18T01:19:57.714177"
   },
   "Content Warning": {
     "appid": 2881650,
@@ -160,12 +160,12 @@
       "publishers": [
         "Evil Landfall?"
       ],
-      "price": "¥ 33.00",
-      "price_en": "¥ 33.00",
+      "price": "¥ 20.46",
+      "price_en": "¥ 20.46",
       "release_date": "2024 年 4 月 1 日",
       "release_date_en": "1 Apr, 2024",
       "metacritic": null,
-      "recommendations": 73850,
+      "recommendations": 73862,
       "platforms": {
         "windows": true,
         "mac": false,
@@ -205,11 +205,11 @@
       ]
     },
     "steamspy": {
-      "ccu": 473
+      "ccu": 427
     },
     "reviews": null,
-    "ccu": 473,
-    "crawled_at": "2026-12-17T02:09:55.431080"
+    "ccu": 427,
+    "crawled_at": "2026-12-18T01:20:13.777105"
   },
   "FEEDERS": {
     "appid": 4408510,
@@ -271,7 +271,7 @@
     "steamspy": null,
     "reviews": null,
     "ccu": 0,
-    "crawled_at": "2026-12-17T02:10:13.699463"
+    "crawled_at": "2026-12-18T01:20:29.820690"
   },
   "Peak": {
     "appid": 3527290,
@@ -289,12 +289,12 @@
         "Aggro Crab",
         "Evil Landfall?"
       ],
-      "price": "¥ 33.00",
-      "price_en": "¥ 33.00",
+      "price": "¥ 20.46",
+      "price_en": "¥ 20.46",
       "release_date": "2025 年 6 月 16 日",
       "release_date_en": "16 Jun, 2025",
       "metacritic": null,
-      "recommendations": 321640,
+      "recommendations": 321721,
       "platforms": {
         "windows": true,
         "mac": false,
@@ -340,11 +340,11 @@
       ]
     },
     "steamspy": {
-      "ccu": 8221
+      "ccu": 7958
     },
     "reviews": null,
-    "ccu": 8221,
-    "crawled_at": "2026-12-17T02:10:31.460057"
+    "ccu": 7958,
+    "crawled_at": "2026-12-18T01:20:46.080580"
   },
   "Phasmophobia": {
     "appid": 739630,
@@ -361,12 +361,12 @@
       "publishers": [
         "Kinetic Games"
       ],
-      "price": "¥ 68.00",
-      "price_en": "¥ 68.00",
+      "price": "¥ 47.60",
+      "price_en": "¥ 47.60",
       "release_date": "2020 年 9 月 18 日",
       "release_date_en": "18 Sep, 2020",
       "metacritic": null,
-      "recommendations": 689838,
+      "recommendations": 689872,
       "platforms": {
         "windows": true,
         "mac": false,
@@ -432,11 +432,11 @@
       ]
     },
     "steamspy": {
-      "ccu": 10049
+      "ccu": 8837
     },
     "reviews": null,
-    "ccu": 10049,
-    "crawled_at": "2026-12-17T02:10:51.718505"
+    "ccu": 8837,
+    "crawled_at": "2026-12-18T01:21:04.676315"
   },
   "驱魔人": {
     "appid": 1929610,
@@ -453,12 +453,12 @@
       "publishers": [
         "Clock Wizard Games"
       ],
-      "price": "¥ 76.00",
-      "price_en": "¥ 76.00",
+      "price": "¥ 30.40",
+      "price_en": "¥ 30.40",
       "release_date": "2023 年 9 月 25 日",
       "release_date_en": "25 Sep, 2023",
       "metacritic": null,
-      "recommendations": 19338,
+      "recommendations": 19336,
       "platforms": {
         "windows": true,
         "mac": false,
@@ -494,11 +494,11 @@
       ]
     },
     "steamspy": {
-      "ccu": 187
+      "ccu": 169
     },
     "reviews": null,
-    "ccu": 187,
-    "crawled_at": "2026-12-17T02:11:09.987474"
+    "ccu": 169,
+    "crawled_at": "2026-12-18T01:21:22.293191"
   },
   "逃生：试炼": {
     "appid": 1304930,
@@ -520,7 +520,7 @@
       "release_date": "2024 年 3 月 5 日",
       "release_date_en": "5 Mar, 2024",
       "metacritic": null,
-      "recommendations": 108371,
+      "recommendations": 108451,
       "platforms": {
         "windows": true,
         "mac": false,
@@ -562,11 +562,11 @@
       ]
     },
     "steamspy": {
-      "ccu": 9271
+      "ccu": 8412
     },
     "reviews": null,
-    "ccu": 9271,
-    "crawled_at": "2026-12-17T02:11:27.796543"
+    "ccu": 8412,
+    "crawled_at": "2026-12-18T01:21:39.737916"
   },
   "猎杀：对决": {
     "appid": 594650,
@@ -576,7 +576,7 @@
       "type": "game",
       "short_description": "《猎杀：对决 1896》是一款硬核高回报的撤离式射击游戏。追踪畸变怪物，在残酷的PvP对抗中生还。深入被历史遗忘的腐化荒泽，夺取悬赏赏金。组队协作，才能求得生存。一无所有葬身荒野，或是满载物资全身而退，都在一念之间。",
       "short_description_en": "Hunt: Showdown 1896 is the brutally rewarding extraction shooter. Track twisted monsters and overcome ruthless PvP. Take bounties in corrupted backwaters lost to history. With a team, you might survive. Die with nothing or get out with everything.",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/594650/1e6f264ef2f81aa8c323cb9deba1cc4764a52488/header_alt_assets_30.jpg?t=1797334767",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/594650/1e6f264ef2f81aa8c323cb9deba1cc4764a52488/header_alt_assets_30.jpg?t=1797515530",
       "developers": [
         "Crytek"
       ],
@@ -588,7 +588,7 @@
       "release_date": "2019 年 8 月 27 日",
       "release_date_en": "27 Aug, 2019",
       "metacritic": 81,
-      "recommendations": 217165,
+      "recommendations": 217198,
       "platforms": {
         "windows": true,
         "mac": false,
@@ -630,11 +630,11 @@
       ]
     },
     "steamspy": {
-      "ccu": 8255
+      "ccu": 7844
     },
     "reviews": null,
-    "ccu": 8255,
-    "crawled_at": "2026-12-17T02:11:42.914449"
+    "ccu": 7844,
+    "crawled_at": "2026-12-18T01:21:56.963467"
   },
   "NARAKA: BLADEPOINT": {
     "appid": 1203220,
@@ -656,7 +656,7 @@
       "release_date": "2021 年 8 月 11 日",
       "release_date_en": "11 Aug, 2021",
       "metacritic": null,
-      "recommendations": 198186,
+      "recommendations": 198191,
       "platforms": {
         "windows": true,
         "mac": false,
@@ -696,11 +696,11 @@
       ]
     },
     "steamspy": {
-      "ccu": 7107
+      "ccu": 5221
     },
     "reviews": null,
-    "ccu": 7107,
-    "crawled_at": "2026-12-17T02:11:57.471895"
+    "ccu": 5221,
+    "crawled_at": "2026-12-18T01:22:13.364442"
   },
   "灰境行者": {
     "appid": 3978820,
@@ -762,7 +762,7 @@
     "steamspy": null,
     "reviews": null,
     "ccu": 0,
-    "crawled_at": "2026-12-17T02:12:15.312317"
+    "crawled_at": "2026-12-18T01:22:32.360638"
   },
   "Haunted": {
     "appid": 3850670,
@@ -820,7 +820,7 @@
     "steamspy": null,
     "reviews": null,
     "ccu": 0,
-    "crawled_at": "2026-12-17T02:12:35.322772"
+    "crawled_at": "2026-12-18T01:22:50.887421"
   },
   "The Reflection": {
     "appid": 4314340,
@@ -837,8 +837,8 @@
       "publishers": [
         "Pinwheels Studio"
       ],
-      "price": "¥ 42.00",
-      "price_en": "¥ 42.00",
+      "price": "¥ 29.40",
+      "price_en": "¥ 29.40",
       "release_date": "2026 年 10 月 23 日",
       "release_date_en": "23 Oct, 2026",
       "metacritic": null,
@@ -876,7 +876,7 @@
     "steamspy": null,
     "reviews": null,
     "ccu": 0,
-    "crawled_at": "2026-12-17T02:12:51.755022"
+    "crawled_at": "2026-12-18T01:23:06.737208"
   },
   "Radio Decay": {
     "appid": 3956540,
@@ -940,7 +940,7 @@
     "steamspy": null,
     "reviews": null,
     "ccu": 0,
-    "crawled_at": "2026-12-17T02:13:13.671879"
+    "crawled_at": "2026-12-18T01:23:27.850095"
   },
   "In Us": {
     "appid": 4640600,
@@ -1004,7 +1004,7 @@
     "steamspy": null,
     "reviews": null,
     "ccu": 0,
-    "crawled_at": "2026-12-17T02:13:35.280411"
+    "crawled_at": "2026-12-18T01:23:49.530924"
   },
   "狂欢猎杀": {
     "appid": 1181550,
@@ -1022,12 +1022,12 @@
       "publishers": [
         "Crytivo"
       ],
-      "price": "¥ 77.00",
-      "price_en": "¥ 77.00",
+      "price": "¥ 46.20",
+      "price_en": "¥ 46.20",
       "release_date": "2026 年 7 月 23 日",
       "release_date_en": "23 Jul, 2026",
       "metacritic": null,
-      "recommendations": 2224,
+      "recommendations": 2223,
       "platforms": {
         "windows": true,
         "mac": false,
@@ -1077,11 +1077,11 @@
       ]
     },
     "steamspy": {
-      "ccu": 40
+      "ccu": 54
     },
     "reviews": null,
-    "ccu": 40,
-    "crawled_at": "2026-12-17T02:13:49.290282"
+    "ccu": 54,
+    "crawled_at": "2026-12-18T01:24:06.624014"
   },
   "月光光心慌慌": {
     "appid": 3219630,
@@ -1104,7 +1104,7 @@
       "release_date": "2026 年 9 月 8 日",
       "release_date_en": "8 Sep, 2026",
       "metacritic": null,
-      "recommendations": 15887,
+      "recommendations": 15890,
       "platforms": {
         "windows": true,
         "mac": false,
@@ -1148,11 +1148,11 @@
       ]
     },
     "steamspy": {
-      "ccu": 299
+      "ccu": 255
     },
     "reviews": null,
-    "ccu": 299,
-    "crawled_at": "2026-12-17T02:14:03.669766"
+    "ccu": 255,
+    "crawled_at": "2026-12-18T01:24:24.445938"
   },
   "土丘：克苏鲁恶兆": {
     "appid": 2569760,
@@ -1169,12 +1169,12 @@
       "publishers": [
         "Nacon"
       ],
-      "price": "¥ 109.00",
-      "price_en": "¥ 109.00",
+      "price": "¥ 70.85",
+      "price_en": "¥ 70.85",
       "release_date": "2026 年 7 月 15 日",
       "release_date_en": "15 Jul, 2026",
       "metacritic": null,
-      "recommendations": 3473,
+      "recommendations": 3474,
       "platforms": {
         "windows": true,
         "mac": false,
@@ -1232,11 +1232,11 @@
       ]
     },
     "steamspy": {
-      "ccu": 92
+      "ccu": 99
     },
     "reviews": null,
-    "ccu": 92,
-    "crawled_at": "2026-12-17T02:14:18.825312"
+    "ccu": 99,
+    "crawled_at": "2026-12-18T01:24:42.477582"
   },
   "MECCHA CHAMELEON": {
     "appid": 4704690,
@@ -1253,12 +1253,12 @@
       "publishers": [
         "lemorion_1224"
       ],
-      "price": "¥ 26.00",
-      "price_en": "¥ 26.00",
+      "price": "¥ 15.60",
+      "price_en": "¥ 15.60",
       "release_date": "2026 年 6 月 9 日",
       "release_date_en": "9 Jun, 2026",
       "metacritic": null,
-      "recommendations": 104342,
+      "recommendations": 104367,
       "platforms": {
         "windows": true,
         "mac": false,
@@ -1300,11 +1300,11 @@
       ]
     },
     "steamspy": {
-      "ccu": 1740
+      "ccu": 1601
     },
     "reviews": null,
-    "ccu": 1740,
-    "crawled_at": "2026-12-17T02:14:33.148832"
+    "ccu": 1601,
+    "crawled_at": "2026-12-18T01:25:00.179420"
   },
   "HELLDIVERS 2": {
     "appid": 553850,
@@ -1321,12 +1321,12 @@
       "publishers": [
         "PlayStation Publishing LLC"
       ],
-      "price": "¥ 198.00",
-      "price_en": "¥ 198.00",
+      "price": "¥ 148.50",
+      "price_en": "¥ 148.50",
       "release_date": "2024 年 2 月 8 日",
       "release_date_en": "8 Feb, 2024",
       "metacritic": null,
-      "recommendations": 862555,
+      "recommendations": 862659,
       "platforms": {
         "windows": true,
         "mac": false,
@@ -1388,11 +1388,11 @@
       ]
     },
     "steamspy": {
-      "ccu": 36738
+      "ccu": 30346
     },
     "reviews": null,
-    "ccu": 36738,
-    "crawled_at": "2026-12-17T02:14:47.771430"
+    "ccu": 30346,
+    "crawled_at": "2026-12-18T01:25:15.307255"
   },
   "Far Far West": {
     "appid": 3124540,
@@ -1402,7 +1402,7 @@
       "type": "game",
       "short_description": "大吼咿哈快上马，西部牛仔英姿飒！《遥遥西土》是一款热闹非凡的4人合作射击游戏，你将踏上西行旅途，一路斩妖杀怪、施法念咒、完成任务、领取赏金。召集队友，完成任务，然后趁你还活着（大多数时候）赶紧拿钱走人。",
       "short_description_en": "Yee-haw, Cowboys! Team up in this chaotic 1-4 player co-op shooter. Journey to the Far Far West to blast monsters, sling spells, complete missions, and collect bounties. Work as a team to get in, get paid and get out (mostly) alive.",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3124540/637b26ee87b2c2e360f84b3ef965c9d3f818127e/header_alt_assets_6_schinese.jpg?t=1796730226",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3124540/584d539800958040b08013c125126c1eb2a8c0c7/header_schinese.jpg?t=1796730226",
       "developers": [
         "Evil Raptor"
       ],
@@ -1414,7 +1414,7 @@
       "release_date": "2026 年 4 月 28 日",
       "release_date_en": "28 Apr, 2026",
       "metacritic": null,
-      "recommendations": 37973,
+      "recommendations": 38007,
       "platforms": {
         "windows": true,
         "mac": false,
@@ -1464,11 +1464,11 @@
       ]
     },
     "steamspy": {
-      "ccu": 2626
+      "ccu": 2343
     },
     "reviews": null,
-    "ccu": 2626,
-    "crawled_at": "2026-12-17T02:15:06.483112"
+    "ccu": 2343,
+    "crawled_at": "2026-12-18T01:25:30.891666"
   },
   "Burglin' Gnomes": {
     "appid": 3844970,
@@ -1490,7 +1490,7 @@
       "release_date": "2026 年 6 月 10 日",
       "release_date_en": "10 Jun, 2026",
       "metacritic": null,
-      "recommendations": 6367,
+      "recommendations": 6381,
       "platforms": {
         "windows": true,
         "mac": false,
@@ -1526,11 +1526,11 @@
       ]
     },
     "steamspy": {
-      "ccu": 419
+      "ccu": 364
     },
     "reviews": null,
-    "ccu": 419,
-    "crawled_at": "2026-12-17T02:15:25.847106"
+    "ccu": 364,
+    "crawled_at": "2026-12-18T01:25:46.544262"
   },
   "一起开火车2": {
     "appid": 2211170,
@@ -1548,12 +1548,12 @@
         "Indoor Astronaut",
         "Kepler Ghost"
       ],
-      "price": "¥ 78.00",
-      "price_en": "¥ 78.00",
+      "price": "¥ 39.00",
+      "price_en": "¥ 39.00",
       "release_date": "2026 年 6 月 11 日",
       "release_date_en": "11 Jun, 2026",
       "metacritic": null,
-      "recommendations": 2104,
+      "recommendations": 2105,
       "platforms": {
         "windows": true,
         "mac": true,
@@ -1621,11 +1621,11 @@
       ]
     },
     "steamspy": {
-      "ccu": 30
+      "ccu": 44
     },
     "reviews": null,
-    "ccu": 30,
-    "crawled_at": "2026-12-17T02:15:41.021969"
+    "ccu": 44,
+    "crawled_at": "2026-12-18T01:26:02.275186"
   },
   "Lost Castle 2": {
     "appid": 2445690,
@@ -1647,7 +1647,7 @@
       "release_date": "2026 年 6 月 10 日",
       "release_date_en": "10 Jun, 2026",
       "metacritic": 83,
-      "recommendations": 11687,
+      "recommendations": 11692,
       "platforms": {
         "windows": true,
         "mac": false,
@@ -1721,11 +1721,11 @@
       ]
     },
     "steamspy": {
-      "ccu": 932
+      "ccu": 726
     },
     "reviews": null,
-    "ccu": 932,
-    "crawled_at": "2026-12-17T02:15:55.410460"
+    "ccu": 726,
+    "crawled_at": "2026-12-18T01:26:17.961971"
   },
   "Deep Rock Galactic": {
     "appid": 548430,
@@ -1735,7 +1735,7 @@
       "type": "game",
       "short_description": "《深岩银河》是一款多人合作类第一人称射击游戏，有着了不起的矮人、100% 可破坏的地形、由程序生成的洞穴以及无数的外星怪物。",
       "short_description_en": "Deep Rock Galactic is a 1-4 player co-op FPS featuring dwarven space miners, procedurally-generated destructible environments, and endless hordes of alien monsters. Explore cave systems, mine for minerals, and work together to survive!",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/548430/74fb1dd6b457b5dc6b2fe139c24e6dae40b64931/header_alt_assets_31_schinese.jpg?t=1796390924",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/548430/b1e38371feae36f3df7981cb883f8b457c6ef13b/header_alt_assets_29_schinese.jpg?t=1797509141",
       "developers": [
         "Ghost Ship Games"
       ],
@@ -1747,7 +1747,7 @@
       "release_date": "2020 年 5 月 13 日",
       "release_date_en": "13 May, 2020",
       "metacritic": 85,
-      "recommendations": 308049,
+      "recommendations": 308089,
       "platforms": {
         "windows": true,
         "mac": false,
@@ -1803,11 +1803,11 @@
       ]
     },
     "steamspy": {
-      "ccu": 6753
+      "ccu": 7766
     },
     "reviews": null,
-    "ccu": 6753,
-    "crawled_at": "2026-12-17T02:16:10.174148"
+    "ccu": 7766,
+    "crawled_at": "2026-12-18T01:26:34.839734"
   },
   "Among Us": {
     "appid": 945360,
@@ -1824,12 +1824,12 @@
       "publishers": [
         "Innersloth"
       ],
-      "price": "¥ 25.00",
-      "price_en": "¥ 25.00",
+      "price": "¥ 15.00",
+      "price_en": "¥ 15.00",
       "release_date": "2018 年 11 月 16 日",
       "release_date_en": "16 Nov, 2018",
       "metacritic": 85,
-      "recommendations": 666581,
+      "recommendations": 666612,
       "platforms": {
         "windows": true,
         "mac": false,
@@ -1877,11 +1877,11 @@
       ]
     },
     "steamspy": {
-      "ccu": 4720
+      "ccu": 4602
     },
     "reviews": null,
-    "ccu": 4720,
-    "crawled_at": "2026-12-17T02:16:24.434856"
+    "ccu": 4602,
+    "crawled_at": "2026-12-18T01:26:50.442361"
   },
   "Sons Of The Forest": {
     "appid": 1326470,
@@ -1898,12 +1898,12 @@
       "publishers": [
         "Newnight "
       ],
-      "price": "¥ 108.00",
-      "price_en": "¥ 108.00",
+      "price": "¥ 29.16",
+      "price_en": "¥ 29.16",
       "release_date": "2024 年 2 月 22 日",
       "release_date_en": "22 Feb, 2024",
       "metacritic": null,
-      "recommendations": 291399,
+      "recommendations": 291432,
       "platforms": {
         "windows": true,
         "mac": false,
@@ -1951,11 +1951,11 @@
       ]
     },
     "steamspy": {
-      "ccu": 3726
+      "ccu": 4442
     },
     "reviews": null,
-    "ccu": 3726,
-    "crawled_at": "2026-12-17T02:16:39.101689"
+    "ccu": 4442,
+    "crawled_at": "2026-12-18T01:27:05.702885"
   },
   "Risk of Rain 2": {
     "appid": 632360,
@@ -1973,12 +1973,12 @@
         "Gearbox Publishing",
         "2K"
       ],
-      "price": "¥ 80.00",
-      "price_en": "¥ 80.00",
+      "price": "¥ 26.40",
+      "price_en": "¥ 26.40",
       "release_date": "2020 年 8 月 11 日",
       "release_date_en": "11 Aug, 2020",
       "metacritic": 85,
-      "recommendations": 244013,
+      "recommendations": 244027,
       "platforms": {
         "windows": true,
         "mac": false,
@@ -2038,11 +2038,11 @@
       ]
     },
     "steamspy": {
-      "ccu": 5720
+      "ccu": 5651
     },
     "reviews": null,
-    "ccu": 5720,
-    "crawled_at": "2026-12-17T02:16:56.743655"
+    "ccu": 5651,
+    "crawled_at": "2026-12-18T01:27:21.062324"
   },
   "Windblown": {
     "appid": 1911610,
@@ -2065,7 +2065,7 @@
       "release_date": "2024 年 10 月 24 日",
       "release_date_en": "24 Oct, 2024",
       "metacritic": null,
-      "recommendations": 9293,
+      "recommendations": 9296,
       "platforms": {
         "windows": true,
         "mac": false,
@@ -2113,11 +2113,11 @@
       ]
     },
     "steamspy": {
-      "ccu": 280
+      "ccu": 218
     },
     "reviews": null,
-    "ccu": 280,
-    "crawled_at": "2026-12-17T02:17:15.874700"
+    "ccu": 218,
+    "crawled_at": "2026-12-18T01:27:36.691191"
   },
   "青蛙小队": {
     "appid": 3989960,
@@ -2134,12 +2134,12 @@
       "publishers": [
         "Panic Stations"
       ],
-      "price": "¥ 16.00",
-      "price_en": "¥ 16.00",
+      "price": "¥ 19.84",
+      "price_en": "¥ 19.84",
       "release_date": "2026 年 6 月 11 日",
       "release_date_en": "11 Jun, 2026",
       "metacritic": null,
-      "recommendations": 406,
+      "recommendations": 407,
       "platforms": {
         "windows": true,
         "mac": false,
@@ -2187,11 +2187,11 @@
       ]
     },
     "steamspy": {
-      "ccu": 28
+      "ccu": 20
     },
     "reviews": null,
-    "ccu": 28,
-    "crawled_at": "2026-12-17T02:17:32.764838"
+    "ccu": 20,
+    "crawled_at": "2026-12-18T01:27:52.335382"
   },
   "Garry's Mod": {
     "appid": 4000,
@@ -2208,12 +2208,12 @@
       "publishers": [
         "Valve"
       ],
-      "price": "¥ 36.00",
-      "price_en": "¥ 36.00",
+      "price": "¥ 18.00",
+      "price_en": "¥ 18.00",
       "release_date": "2006 年 11 月 29 日",
       "release_date_en": "29 Nov, 2006",
       "metacritic": null,
-      "recommendations": 1106320,
+      "recommendations": 1106433,
       "platforms": {
         "windows": true,
         "mac": false,
@@ -2285,11 +2285,11 @@
       ]
     },
     "steamspy": {
-      "ccu": 18144
+      "ccu": 18881
     },
     "reviews": null,
-    "ccu": 18144,
-    "crawled_at": "2026-12-17T02:17:51.525793"
+    "ccu": 18881,
+    "crawled_at": "2026-12-18T01:28:08.043231"
   },
   "Crab Game": {
     "appid": 1782210,
@@ -2349,11 +2349,11 @@
       ]
     },
     "steamspy": {
-      "ccu": 1293
+      "ccu": 8075
     },
     "reviews": null,
-    "ccu": 1293,
-    "crawled_at": "2026-12-17T02:18:10.203700"
+    "ccu": 8075,
+    "crawled_at": "2026-12-18T01:28:23.181738"
   },
   "Dead by Daylight": {
     "appid": 381210,
@@ -2375,7 +2375,7 @@
       "release_date": "2016 年 6 月 14 日",
       "release_date_en": "14 Jun, 2016",
       "metacritic": null,
-      "recommendations": 704395,
+      "recommendations": 704506,
       "platforms": {
         "windows": true,
         "mac": false,
@@ -2433,11 +2433,11 @@
       ]
     },
     "steamspy": {
-      "ccu": 37584
+      "ccu": 35632
     },
     "reviews": null,
-    "ccu": 37584,
-    "crawled_at": "2026-12-17T02:18:28.098897"
+    "ccu": 35632,
+    "crawled_at": "2026-12-18T01:28:39.359376"
   },
   "Dear Passengers": {
     "appid": 4534960,
@@ -2493,6 +2493,6 @@
     "steamspy": null,
     "reviews": null,
     "ccu": 0,
-    "crawled_at": "2026-12-17T02:18:56.309025"
+    "crawled_at": "2026-12-18T01:28:58.752696"
   }
 }
