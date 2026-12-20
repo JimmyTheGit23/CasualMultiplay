@@ -249,7 +249,7 @@
       "is_official": true,
       "contents": "Hey hey semibots! Here is yet another small update with some fixes for our latest content update! NEW CHANGES FIXES NEW Museum of Human Art - Added a new room! CHANGES Item Pocket C.A.R.T. - No longer"
     },
-    "crawled_at": "2026-12-19T01:22:19.991687"
+    "crawled_at": "2026-12-20T00:54:15.409974"
   },
   "Lethal Company": {
     "appid": 1966720,
@@ -501,7 +501,7 @@
       "is_official": true,
       "contents": "Hello, long time no see! Version 80 is out in beta for you to test. You can access it by opting into the public beta branch for Lethal Company on Steam. V80 brings a complete rework of March's exterio"
     },
-    "crawled_at": "2026-12-19T01:22:21.212919"
+    "crawled_at": "2026-12-20T00:54:16.594291"
   },
   "Phasmophobia": {
     "appid": 739630,
@@ -753,7 +753,7 @@
       "is_official": true,
       "contents": "Welcome back, Ghost Hunters. Fantastic work surviving Krampus and completing the Winter's Jest Community Goal! The Krampus Watch ID Card & Badge set is now available for all players who log in during "
     },
-    "crawled_at": "2026-12-19T01:22:22.470156"
+    "crawled_at": "2026-12-20T00:54:17.885543"
   },
   "Content Warning": {
     "appid": 2881650,
@@ -1005,7 +1005,7 @@
       "is_official": true,
       "contents": "Hello Spööktubers! Thank you for your patience as we're fixing bugs on all platforms.Here's a new patch fixing some stuff!For those of you wondering when crossplay between Switch 1 & 2 and other platf"
     },
-    "crawled_at": "2026-12-19T01:22:23.640907"
+    "crawled_at": "2026-12-20T00:54:19.135069"
   },
   "FEEDERS": {
     "appid": 4408510,
@@ -1256,11 +1256,22 @@
       "is_official": true,
       "contents": "Gave the HUD a fresh redesign. New look across the board — the status bars (Health, Stamina, Radiation) and the bottom belt all got reworked. Same info, cleaner read. More guns coming with new solo ex"
     },
-    "crawled_at": "2026-12-19T01:22:24.887628"
+    "crawled_at": "2026-12-20T00:54:20.378437"
   },
   "NARAKA: BLADEPOINT": {
     "appid": 1203220,
     "all": [
+      {
+        "date": "2026-12-19",
+        "datetime": "2026-12-19T10:00:23",
+        "title": "CLAIM 8 CRATES TO OPEN UP TO 3 COSMETICS! | NARAKA FEST 2026",
+        "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463740843",
+        "author": "Yeeeeee",
+        "feed_label": "Community Announcements",
+        "is_patch": false,
+        "is_official": true,
+        "contents": "Here's everything you need to know about Naraka Fest 2026 — the key announcements at a glance. Let's take a look!CUSTOM PRIZE POOL & PLAY TO LEVEL UPEvery peak has its master. At this year's \\, pledge"
+      },
       {
         "date": "2026-12-15",
         "datetime": "2026-12-15T11:38:51",
@@ -1354,17 +1365,6 @@
         "datetime": "2026-11-17T09:33:09",
         "title": "NARAKA: BLADEPOINT Banned Players List November 17th",
         "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1849458702692939",
-        "author": "Yeeeeee",
-        "feed_label": "Community Announcements",
-        "is_patch": false,
-        "is_official": true,
-        "contents": "Dear players,NARAKA: BLADEPOINT is committed to creating a fair and healthy competitive environment. We have not only used new anti-cheat technologies, but also established special cheat-reporting rew"
-      },
-      {
-        "date": "2026-11-10",
-        "datetime": "2026-11-10T12:53:44",
-        "title": "NARAKA: BLADEPOINT Banned Players List November 10th",
-        "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1848664643359279",
         "author": "Yeeeeee",
         "feed_label": "Community Announcements",
         "is_patch": false,
@@ -1375,6 +1375,17 @@
     "patches": [],
     "announcements": [
       {
+        "date": "2026-12-19",
+        "datetime": "2026-12-19T10:00:23",
+        "title": "CLAIM 8 CRATES TO OPEN UP TO 3 COSMETICS! | NARAKA FEST 2026",
+        "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463740843",
+        "author": "Yeeeeee",
+        "feed_label": "Community Announcements",
+        "is_patch": false,
+        "is_official": true,
+        "contents": "Here's everything you need to know about Naraka Fest 2026 — the key announcements at a glance. Let's take a look!CUSTOM PRIZE POOL & PLAY TO LEVEL UPEvery peak has its master. At this year's \\, pledge"
+      },
+      {
         "date": "2026-12-15",
         "datetime": "2026-12-15T11:38:51",
         "title": "NARAKA: BLADEPOINT Banned Players List December 15th",
@@ -1472,32 +1483,21 @@
         "is_patch": false,
         "is_official": true,
         "contents": "Dear players,NARAKA: BLADEPOINT is committed to creating a fair and healthy competitive environment. We have not only used new anti-cheat technologies, but also established special cheat-reporting rew"
-      },
-      {
-        "date": "2026-11-10",
-        "datetime": "2026-11-10T12:53:44",
-        "title": "NARAKA: BLADEPOINT Banned Players List November 10th",
-        "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1848664643359279",
-        "author": "Yeeeeee",
-        "feed_label": "Community Announcements",
-        "is_patch": false,
-        "is_official": true,
-        "contents": "Dear players,NARAKA: BLADEPOINT is committed to creating a fair and healthy competitive environment. We have not only used new anti-cheat technologies, but also established special cheat-reporting rew"
       }
     ],
     "latest": {
-      "date": "2026-12-15",
-      "datetime": "2026-12-15T11:38:51",
-      "title": "NARAKA: BLADEPOINT Banned Players List December 15th",
-      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137133184",
+      "date": "2026-12-19",
+      "datetime": "2026-12-19T10:00:23",
+      "title": "CLAIM 8 CRATES TO OPEN UP TO 3 COSMETICS! | NARAKA FEST 2026",
+      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463740843",
       "author": "Yeeeeee",
       "feed_label": "Community Announcements",
       "is_patch": false,
       "is_official": true,
-      "contents": "Dear players,NARAKA: BLADEPOINT is committed to creating a fair and healthy competitive environment. We have not only used new anti-cheat technologies, but also established special cheat-reporting rew"
+      "contents": "Here's everything you need to know about Naraka Fest 2026 — the key announcements at a glance. Let's take a look!CUSTOM PRIZE POOL & PLAY TO LEVEL UPEvery peak has its master. At this year's \\, pledge"
     },
     "latest_patch": null,
-    "crawled_at": "2026-12-19T01:22:26.169407"
+    "crawled_at": "2026-12-20T00:54:21.595088"
   },
   "Dead by Daylight": {
     "appid": 381210,
@@ -1749,6 +1749,6 @@
       "is_official": true,
       "contents": "As the end of the year approaches, we wanted to leave you with one more Live Balance treat. Building on last week's changes, a combination of internal Killer data and your feedback (seriously, thank y"
     },
-    "crawled_at": "2026-12-19T01:22:27.364319"
+    "crawled_at": "2026-12-20T00:54:23.005463"
   }
 }
