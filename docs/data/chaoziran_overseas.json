@@ -3,11 +3,11 @@
     "package_id": "com.game.tombbusters",
     "source": "Google Play",
     "url": "https://play.google.com/store/apps/details?id=com.game.tombbusters",
-    "rating": 3.6,
-    "review_count": 1530,
+    "rating": 4.3,
+    "review_count": 1490,
     "description": "Hilarious Co-op Horror Extraction",
     "category": "FAMILY",
-    "crawled_at": "2026-12-20 00:53"
+    "crawled_at": "2026-12-21 01:17"
   },
   "google_play_reviews": [
     {
@@ -19,15 +19,15 @@
       "source": "Google Play"
     },
     {
+      "text": "Third-party app stores",
+      "source": "Google Play"
+    },
+    {
       "text": "Personalization in Play",
       "source": "Google Play"
     },
     {
       "text": "Cooperative multiplayer",
-      "source": "Google Play"
-    },
-    {
-      "text": "Ratings and reviews are verified",
       "source": "Google Play"
     }
   ],
@@ -37,7 +37,7 @@
       "title": "okay VR horror games are no joke.",
       "video_id": "d7IZlnLTdww",
       "url": "https://www.youtube.com/watch?v=d7IZlnLTdww",
-      "views": "889,301 views",
+      "views": "890,000 views",
       "channel": "daukey",
       "published": "2y ago",
       "duration": "24:33"
@@ -46,16 +46,25 @@
       "title": "Tomb Busters - Nogla Won't Stay Away From Me!",
       "video_id": "EnuSSZ8nN4I",
       "url": "https://www.youtube.com/watch?v=EnuSSZ8nN4I",
-      "views": "521,353 views",
+      "views": "521,555 views",
       "channel": "VanossGaming",
       "published": "6mo ago",
       "duration": "27:18"
     },
     {
+      "title": "Don't get caught! Steal the treasure from this dangerous place!【 Paranormal Squad 】",
+      "video_id": "uf49EB_S4rc",
+      "url": "https://www.youtube.com/watch?v=uf49EB_S4rc",
+      "views": "320,898 views",
+      "channel": "ちろぴの",
+      "published": "5mo ago",
+      "duration": "32:10"
+    },
+    {
       "title": "THIS MOBILE LETHAL-LIKE IS ACTUALLY HILARIOUS!!! | Tomb Busters (w/ Kyle & Squirrel)",
       "video_id": "O_JjLJQdGh0",
       "url": "https://www.youtube.com/watch?v=O_JjLJQdGh0",
-      "views": "439,738 views",
+      "views": "439,831 views",
       "channel": "CaRtOoNz",
       "published": "5mo ago",
       "duration": "1:26:18"
@@ -64,7 +73,7 @@
       "title": "Tomb Busters | Launch Gameplay Trailer",
       "video_id": "SozbL_ez72Y",
       "url": "https://www.youtube.com/watch?v=SozbL_ez72Y",
-      "views": "429,086 views",
+      "views": "429,088 views",
       "channel": "Tomb Busters",
       "published": "6mo ago",
       "duration": "0:56"
@@ -73,7 +82,7 @@
       "title": "Three Idiots VS Funniest New Horror Game",
       "video_id": "m6ENmCcWhBc",
       "url": "https://www.youtube.com/watch?v=m6ENmCcWhBc",
-      "views": "199,402 views",
+      "views": "199,574 views",
       "channel": "SeeReax",
       "published": "6mo ago",
       "duration": "43:39"
@@ -82,7 +91,7 @@
       "title": "Goofy Gang Explores SCARY TOMBS... (Tomb Busters)",
       "video_id": "l9WdUDC67bY",
       "url": "https://www.youtube.com/watch?v=l9WdUDC67bY",
-      "views": "199,516 views",
+      "views": "199,831 views",
       "channel": "Goofy Gang",
       "published": "6mo ago",
       "duration": "20:27"
@@ -91,7 +100,7 @@
       "title": "We Explored Cursed Tombs!",
       "video_id": "vJXmp4iKiD0",
       "url": "https://www.youtube.com/watch?v=vJXmp4iKiD0",
-      "views": "159,059 views",
+      "views": "159,306 views",
       "channel": "daukeytoo",
       "published": "6mo ago",
       "duration": "26:47"
@@ -100,7 +109,7 @@
       "title": "MARCEL KNOWS HIS FRIENDS TOO WELL!",
       "video_id": "QPOYv5LH884",
       "url": "https://www.youtube.com/watch?v=QPOYv5LH884",
-      "views": "226,802 views",
+      "views": "226,809 views",
       "channel": "Terroriser",
       "published": "6mo ago",
       "duration": "23:43"
@@ -109,19 +118,10 @@
       "title": "Three Idiots vs Monster Game",
       "video_id": "aLCnmer5Kcs",
       "url": "https://www.youtube.com/watch?v=aLCnmer5Kcs",
-      "views": "122,802 views",
+      "views": "122,873 views",
       "channel": "Rhymestyle",
       "published": "6mo ago",
       "duration": "24:34"
-    },
-    {
-      "title": "Three Idiots VS Tomb Busters",
-      "video_id": "vkWatJzT3U0",
-      "url": "https://www.youtube.com/watch?v=vkWatJzT3U0",
-      "views": "113,861 views",
-      "channel": "DotoDoya",
-      "published": "6mo ago",
-      "duration": "21:44"
     }
   ],
   "official_news_en": [],
@@ -136,7 +136,7 @@
     "us": {
       "name": "美国",
       "rating": 4.57,
-      "rating_count": 1114,
+      "rating_count": 1115,
       "current_version": "1.34.29",
       "price": "Free",
       "genre": "Games"
@@ -144,7 +144,7 @@
     "jp": {
       "name": "日本",
       "rating": 4.44,
-      "rating_count": 3311,
+      "rating_count": 3313,
       "current_version": "1.34.29",
       "price": "無料",
       "genre": "Games"
@@ -215,6 +215,6 @@
       "rating_count": 0
     }
   },
-  "crawled_at": "2026-12-20T00:54:15.060324",
-  "crawled_date": "2026-12-20"
+  "crawled_at": "2026-12-21T01:18:15.707146",
+  "crawled_date": "2026-12-21"
 }
