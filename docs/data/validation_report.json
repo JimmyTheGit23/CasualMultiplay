@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "validated_at": "2026-12-21T09:19:22.877412+08:00",
-    "date": "2026-12-21",
+    "validated_at": "2026-12-22T11:26:43.070266+08:00",
+    "date": "2026-12-22",
     "passed": true,
     "total_checks": 18,
     "pass_count": 18,
@@ -108,7 +108,7 @@
     {
       "name": "history 最新日期",
       "status": "PASS",
-      "message": "今天 (2026-12-21) 数据已入库",
+      "message": "今天 (2026-12-22) 数据已入库",
       "details": []
     },
     {

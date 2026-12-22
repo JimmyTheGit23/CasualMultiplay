@@ -249,7 +249,7 @@
       "is_official": true,
       "contents": "Hey hey semibots! Here is yet another small update with some fixes for our latest content update! NEW CHANGES FIXES NEW Museum of Human Art - Added a new room! CHANGES Item Pocket C.A.R.T. - No longer"
     },
-    "crawled_at": "2026-12-21T01:18:16.258784"
+    "crawled_at": "2026-12-22T03:25:44.114137"
   },
   "Lethal Company": {
     "appid": 1966720,
@@ -501,7 +501,7 @@
       "is_official": true,
       "contents": "Hello, long time no see! Version 80 is out in beta for you to test. You can access it by opting into the public beta branch for Lethal Company on Steam. V80 brings a complete rework of March's exterio"
     },
-    "crawled_at": "2026-12-21T01:18:17.888816"
+    "crawled_at": "2026-12-22T03:25:45.296754"
   },
   "Phasmophobia": {
     "appid": 739630,
@@ -753,7 +753,7 @@
       "is_official": true,
       "contents": "Welcome back, Ghost Hunters. Fantastic work surviving Krampus and completing the Winter's Jest Community Goal! The Krampus Watch ID Card & Badge set is now available for all players who log in during "
     },
-    "crawled_at": "2026-12-21T01:18:19.444453"
+    "crawled_at": "2026-12-22T03:25:46.595648"
   },
   "Content Warning": {
     "appid": 2881650,
@@ -1005,7 +1005,7 @@
       "is_official": true,
       "contents": "Hello Spööktubers! Thank you for your patience as we're fixing bugs on all platforms.Here's a new patch fixing some stuff!For those of you wondering when crossplay between Switch 1 & 2 and other platf"
     },
-    "crawled_at": "2026-12-21T01:18:20.870949"
+    "crawled_at": "2026-12-22T03:25:47.979900"
   },
   "FEEDERS": {
     "appid": 4408510,
@@ -1256,12 +1256,23 @@
       "is_official": true,
       "contents": "Gave the HUD a fresh redesign. New look across the board — the status bars (Health, Stamina, Radiation) and the bottom belt all got reworked. Same info, cleaner read. More guns coming with new solo ex"
     },
-    "crawled_at": "2026-12-21T01:18:22.159568"
+    "crawled_at": "2026-12-22T03:25:49.211462"
   },
   "NARAKA: BLADEPOINT": {
     "appid": 1203220,
     "all": [
       {
+        "date": "2026-12-21",
+        "datetime": "2026-12-21T03:01:18",
+        "title": "Good news! 20GB lighter and download the game to claim Devourer Treasure x10.",
+        "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463746098",
+        "author": "Yeeeeee",
+        "feed_label": "Community Announcements",
+        "is_patch": false,
+        "is_official": true,
+        "contents": "Dear Players,The December 20th PT update will introduce a new client resource optimization technology. Once the update is complete, the game's overall storage footprint will be reduced by approximatel"
+      },
+      {
         "date": "2026-12-19",
         "datetime": "2026-12-19T10:00:23",
         "title": "CLAIM 8 CRATES TO OPEN UP TO 3 COSMETICS! | NARAKA FEST 2026",
@@ -1359,22 +1370,22 @@
         "is_patch": false,
         "is_official": true,
         "contents": "Dear players,The servers of NARAKA: BLADEPOINT will be suspended for maintenance from Nov. 18th, 2026 23:00 (UTC) to Nov. 19th, 2026 04:00 (UTC). We suggest you log out in advance and enter the game a"
-      },
-      {
-        "date": "2026-11-17",
-        "datetime": "2026-11-17T09:33:09",
-        "title": "NARAKA: BLADEPOINT Banned Players List November 17th",
-        "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1849458702692939",
-        "author": "Yeeeeee",
-        "feed_label": "Community Announcements",
-        "is_patch": false,
-        "is_official": true,
-        "contents": "Dear players,NARAKA: BLADEPOINT is committed to creating a fair and healthy competitive environment. We have not only used new anti-cheat technologies, but also established special cheat-reporting rew"
       }
     ],
     "patches": [],
     "announcements": [
       {
+        "date": "2026-12-21",
+        "datetime": "2026-12-21T03:01:18",
+        "title": "Good news! 20GB lighter and download the game to claim Devourer Treasure x10.",
+        "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463746098",
+        "author": "Yeeeeee",
+        "feed_label": "Community Announcements",
+        "is_patch": false,
+        "is_official": true,
+        "contents": "Dear Players,The December 20th PT update will introduce a new client resource optimization technology. Once the update is complete, the game's overall storage footprint will be reduced by approximatel"
+      },
+      {
         "date": "2026-12-19",
         "datetime": "2026-12-19T10:00:23",
         "title": "CLAIM 8 CRATES TO OPEN UP TO 3 COSMETICS! | NARAKA FEST 2026",
@@ -1472,32 +1483,21 @@
         "is_patch": false,
         "is_official": true,
         "contents": "Dear players,The servers of NARAKA: BLADEPOINT will be suspended for maintenance from Nov. 18th, 2026 23:00 (UTC) to Nov. 19th, 2026 04:00 (UTC). We suggest you log out in advance and enter the game a"
-      },
-      {
-        "date": "2026-11-17",
-        "datetime": "2026-11-17T09:33:09",
-        "title": "NARAKA: BLADEPOINT Banned Players List November 17th",
-        "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1849458702692939",
-        "author": "Yeeeeee",
-        "feed_label": "Community Announcements",
-        "is_patch": false,
-        "is_official": true,
-        "contents": "Dear players,NARAKA: BLADEPOINT is committed to creating a fair and healthy competitive environment. We have not only used new anti-cheat technologies, but also established special cheat-reporting rew"
       }
     ],
     "latest": {
-      "date": "2026-12-19",
-      "datetime": "2026-12-19T10:00:23",
-      "title": "CLAIM 8 CRATES TO OPEN UP TO 3 COSMETICS! | NARAKA FEST 2026",
-      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463740843",
+      "date": "2026-12-21",
+      "datetime": "2026-12-21T03:01:18",
+      "title": "Good news! 20GB lighter and download the game to claim Devourer Treasure x10.",
+      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463746098",
       "author": "Yeeeeee",
       "feed_label": "Community Announcements",
       "is_patch": false,
       "is_official": true,
-      "contents": "Here's everything you need to know about Naraka Fest 2026 — the key announcements at a glance. Let's take a look!CUSTOM PRIZE POOL & PLAY TO LEVEL UPEvery peak has its master. At this year's \\, pledge"
+      "contents": "Dear Players,The December 20th PT update will introduce a new client resource optimization technology. Once the update is complete, the game's overall storage footprint will be reduced by approximatel"
     },
     "latest_patch": null,
-    "crawled_at": "2026-12-21T01:18:23.533175"
+    "crawled_at": "2026-12-22T03:25:50.599562"
   },
   "Dead by Daylight": {
     "appid": 381210,
@@ -1749,6 +1749,6 @@
       "is_official": true,
       "contents": "As the end of the year approaches, we wanted to leave you with one more Live Balance treat. Building on last week's changes, a combination of internal Killer data and your feedback (seriously, thank y"
     },
-    "crawled_at": "2026-12-21T01:18:24.798780"
+    "crawled_at": "2026-12-22T03:25:51.824867"
   }
 }
