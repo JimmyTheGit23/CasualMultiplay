@@ -249,7 +249,7 @@
       "is_official": true,
       "contents": "Hey hey semibots! Here is yet another small update with some fixes for our latest content update! NEW CHANGES FIXES NEW Museum of Human Art - Added a new room! CHANGES Item Pocket C.A.R.T. - No longer"
     },
-    "crawled_at": "2026-12-29T04:23:55.273345"
+    "crawled_at": "2026-12-30T02:47:41.408574"
   },
   "Lethal Company": {
     "appid": 1966720,
@@ -501,7 +501,7 @@
       "is_official": true,
       "contents": "Hello, long time no see! Version 80 is out in beta for you to test. You can access it by opting into the public beta branch for Lethal Company on Steam. V80 brings a complete rework of March's exterio"
     },
-    "crawled_at": "2026-12-29T04:23:56.488486"
+    "crawled_at": "2026-12-30T02:47:42.557459"
   },
   "Phasmophobia": {
     "appid": 739630,
@@ -753,7 +753,7 @@
       "is_official": true,
       "contents": "Welcome back, Ghost Hunters. Fantastic work surviving Krampus and completing the Winter's Jest Community Goal! The Krampus Watch ID Card & Badge set is now available for all players who log in during "
     },
-    "crawled_at": "2026-12-29T04:23:57.688141"
+    "crawled_at": "2026-12-30T02:47:43.745626"
   },
   "Content Warning": {
     "appid": 2881650,
@@ -1005,7 +1005,7 @@
       "is_official": true,
       "contents": "Hello Spööktubers! Thank you for your patience as we're fixing bugs on all platforms.Here's a new patch fixing some stuff!For those of you wondering when crossplay between Switch 1 & 2 and other platf"
     },
-    "crawled_at": "2026-12-29T04:23:58.838099"
+    "crawled_at": "2026-12-30T02:47:45.000434"
   },
   "FEEDERS": {
     "appid": 4408510,
@@ -1256,12 +1256,34 @@
       "is_official": true,
       "contents": "Gave the HUD a fresh redesign. New look across the board — the status bars (Health, Stamina, Radiation) and the bottom belt all got reworked. Same info, cleaner read. More guns coming with new solo ex"
     },
-    "crawled_at": "2026-12-29T04:23:59.955714"
+    "crawled_at": "2026-12-30T02:47:46.124363"
   },
   "NARAKA: BLADEPOINT": {
     "appid": 1203220,
     "all": [
       {
+        "date": "2026-12-29",
+        "datetime": "2026-12-29T15:36:30",
+        "title": "NARAKA: BLADEPOINT Update – December 30th, 2026",
+        "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463775100",
+        "author": "Yeeeeee",
+        "feed_label": "Community Announcements",
+        "is_patch": false,
+        "is_official": true,
+        "contents": "Dear players,The servers of NARAKA: BLADEPOINT will be suspended for maintenance from Dec. 29, 2026 at 23:00 (UTC) to Dec. 30, 2026 at 04:00 (UTC). We suggest all players quit the game in advance and "
+      },
+      {
+        "date": "2026-12-29",
+        "datetime": "2026-12-29T14:20:17",
+        "title": "NARAKA: BLADEPOINT Banned Players List December 29th",
+        "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463774859",
+        "author": "Yeeeeee",
+        "feed_label": "Community Announcements",
+        "is_patch": false,
+        "is_official": true,
+        "contents": "Dear players,NARAKA: BLADEPOINT is committed to creating a fair and healthy competitive environment. We have not only used new anti-cheat technologies, but also established special cheat-reporting rew"
+      },
+      {
         "date": "2026-12-22",
         "datetime": "2026-12-22T12:08:30",
         "title": "NARAKA: BLADEPOINT Banned Players List December 20th",
@@ -1348,33 +1370,33 @@
         "is_patch": false,
         "is_official": true,
         "contents": "Dear players,NARAKA: BLADEPOINT is committed to creating a fair and healthy competitive environment. We have not only used new anti-cheat technologies, but also established special cheat-reporting rew"
-      },
-      {
-        "date": "2026-11-22",
-        "datetime": "2026-11-22T16:31:12",
-        "title": "NARAKA: BLADEPOINT Maintenance Notice - November 22",
-        "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1849827110438887",
-        "author": "Misty",
-        "feed_label": "Community Announcements",
-        "is_patch": false,
-        "is_official": true,
-        "contents": "Dear Players,Due to a network issue, the servers will be taken offline for temporary maintenance expected to last approximately 3 hours at 9:00 11/22 PT. We sincerely apologize for the inconvenience t"
-      },
-      {
-        "date": "2026-11-19",
-        "datetime": "2026-11-19T13:52:47",
-        "title": "NARAKA: BLADEPOINT отправилась в Антарктиду: новое событие добавило экспедицию, рыбалку и десятки наград",
-        "url": "https://steamstore-a.akamaihd.net/news/externalpost/PlayGround.ru - официальная группа/1849827110428442",
-        "author": "",
-        "feed_label": "PlayGround.ru - официальная группа",
-        "is_patch": false,
-        "is_official": false,
-        "contents": "19 ноября NARAKA: BLADEPOINT получила крупное обновление с несколькими временными событиями, изменениями баланса и расширением игрового контента. Главной новинкой стала «Полярная экспедиция» — совмест"
       }
     ],
     "patches": [],
     "announcements": [
       {
+        "date": "2026-12-29",
+        "datetime": "2026-12-29T15:36:30",
+        "title": "NARAKA: BLADEPOINT Update – December 30th, 2026",
+        "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463775100",
+        "author": "Yeeeeee",
+        "feed_label": "Community Announcements",
+        "is_patch": false,
+        "is_official": true,
+        "contents": "Dear players,The servers of NARAKA: BLADEPOINT will be suspended for maintenance from Dec. 29, 2026 at 23:00 (UTC) to Dec. 30, 2026 at 04:00 (UTC). We suggest all players quit the game in advance and "
+      },
+      {
+        "date": "2026-12-29",
+        "datetime": "2026-12-29T14:20:17",
+        "title": "NARAKA: BLADEPOINT Banned Players List December 29th",
+        "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463774859",
+        "author": "Yeeeeee",
+        "feed_label": "Community Announcements",
+        "is_patch": false,
+        "is_official": true,
+        "contents": "Dear players,NARAKA: BLADEPOINT is committed to creating a fair and healthy competitive environment. We have not only used new anti-cheat technologies, but also established special cheat-reporting rew"
+      },
+      {
         "date": "2026-12-22",
         "datetime": "2026-12-22T12:08:30",
         "title": "NARAKA: BLADEPOINT Banned Players List December 20th",
@@ -1461,43 +1483,21 @@
         "is_patch": false,
         "is_official": true,
         "contents": "Dear players,NARAKA: BLADEPOINT is committed to creating a fair and healthy competitive environment. We have not only used new anti-cheat technologies, but also established special cheat-reporting rew"
-      },
-      {
-        "date": "2026-11-22",
-        "datetime": "2026-11-22T16:31:12",
-        "title": "NARAKA: BLADEPOINT Maintenance Notice - November 22",
-        "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1849827110438887",
-        "author": "Misty",
-        "feed_label": "Community Announcements",
-        "is_patch": false,
-        "is_official": true,
-        "contents": "Dear Players,Due to a network issue, the servers will be taken offline for temporary maintenance expected to last approximately 3 hours at 9:00 11/22 PT. We sincerely apologize for the inconvenience t"
-      },
-      {
-        "date": "2026-11-19",
-        "datetime": "2026-11-19T13:52:47",
-        "title": "NARAKA: BLADEPOINT отправилась в Антарктиду: новое событие добавило экспедицию, рыбалку и десятки наград",
-        "url": "https://steamstore-a.akamaihd.net/news/externalpost/PlayGround.ru - официальная группа/1849827110428442",
-        "author": "",
-        "feed_label": "PlayGround.ru - официальная группа",
-        "is_patch": false,
-        "is_official": false,
-        "contents": "19 ноября NARAKA: BLADEPOINT получила крупное обновление с несколькими временными событиями, изменениями баланса и расширением игрового контента. Главной новинкой стала «Полярная экспедиция» — совмест"
       }
     ],
     "latest": {
-      "date": "2026-12-22",
-      "datetime": "2026-12-22T12:08:30",
-      "title": "NARAKA: BLADEPOINT Banned Players List December 20th",
-      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463751162",
+      "date": "2026-12-29",
+      "datetime": "2026-12-29T15:36:30",
+      "title": "NARAKA: BLADEPOINT Update – December 30th, 2026",
+      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463775100",
       "author": "Yeeeeee",
       "feed_label": "Community Announcements",
       "is_patch": false,
       "is_official": true,
-      "contents": "Dear players,NARAKA: BLADEPOINT is committed to creating a fair and healthy competitive environment. We have not only used new anti-cheat technologies, but also established special cheat-reporting rew"
+      "contents": "Dear players,The servers of NARAKA: BLADEPOINT will be suspended for maintenance from Dec. 29, 2026 at 23:00 (UTC) to Dec. 30, 2026 at 04:00 (UTC). We suggest all players quit the game in advance and "
     },
     "latest_patch": null,
-    "crawled_at": "2026-12-29T04:24:01.077885"
+    "crawled_at": "2026-12-30T02:47:47.496058"
   },
   "Dead by Daylight": {
     "appid": 381210,
@@ -1749,6 +1749,6 @@
       "is_official": true,
       "contents": "As the end of the year approaches, we wanted to leave you with one more Live Balance treat. Building on last week's changes, a combination of internal Killer data and your feedback (seriously, thank y"
     },
-    "crawled_at": "2026-12-29T04:24:02.207415"
+    "crawled_at": "2026-12-30T02:47:48.709846"
   }
 }
