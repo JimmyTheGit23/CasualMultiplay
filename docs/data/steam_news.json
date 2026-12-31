@@ -249,7 +249,7 @@
       "is_official": true,
       "contents": "Hey hey semibots! Here is yet another small update with some fixes for our latest content update! NEW CHANGES FIXES NEW Museum of Human Art - Added a new room! CHANGES Item Pocket C.A.R.T. - No longer"
     },
-    "crawled_at": "2026-12-30T02:47:41.408574"
+    "crawled_at": "2026-12-31T02:35:20.784178"
   },
   "Lethal Company": {
     "appid": 1966720,
@@ -501,7 +501,7 @@
       "is_official": true,
       "contents": "Hello, long time no see! Version 80 is out in beta for you to test. You can access it by opting into the public beta branch for Lethal Company on Steam. V80 brings a complete rework of March's exterio"
     },
-    "crawled_at": "2026-12-30T02:47:42.557459"
+    "crawled_at": "2026-12-31T02:35:21.908841"
   },
   "Phasmophobia": {
     "appid": 739630,
@@ -753,7 +753,7 @@
       "is_official": true,
       "contents": "Welcome back, Ghost Hunters. Fantastic work surviving Krampus and completing the Winter's Jest Community Goal! The Krampus Watch ID Card & Badge set is now available for all players who log in during "
     },
-    "crawled_at": "2026-12-30T02:47:43.745626"
+    "crawled_at": "2026-12-31T02:35:23.076051"
   },
   "Content Warning": {
     "appid": 2881650,
@@ -1005,7 +1005,7 @@
       "is_official": true,
       "contents": "Hello Spööktubers! Thank you for your patience as we're fixing bugs on all platforms.Here's a new patch fixing some stuff!For those of you wondering when crossplay between Switch 1 & 2 and other platf"
     },
-    "crawled_at": "2026-12-30T02:47:45.000434"
+    "crawled_at": "2026-12-31T02:35:24.194303"
   },
   "FEEDERS": {
     "appid": 4408510,
@@ -1256,11 +1256,22 @@
       "is_official": true,
       "contents": "Gave the HUD a fresh redesign. New look across the board — the status bars (Health, Stamina, Radiation) and the bottom belt all got reworked. Same info, cleaner read. More guns coming with new solo ex"
     },
-    "crawled_at": "2026-12-30T02:47:46.124363"
+    "crawled_at": "2026-12-31T02:35:25.320371"
   },
   "NARAKA: BLADEPOINT": {
     "appid": 1203220,
     "all": [
+      {
+        "date": "2026-12-30",
+        "datetime": "2026-12-30T03:12:31",
+        "title": "ALPENGLOW SEASON IS LIVE NOW! CHECK WHAT’S NEW THIS TIME",
+        "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463776708",
+        "author": "Misty",
+        "feed_label": "Community Announcements",
+        "is_patch": false,
+        "is_official": true,
+        "contents": "THE HERALD'S TRIAL UPDATE: LET'S TURN THE TIDEShifting Shadow Corruption turns the tide!New Mechanic 「Shifting Shadow Corruption」「Shifting Shadow Corruption」 may occur late in the match. When it does,"
+      },
       {
         "date": "2026-12-29",
         "datetime": "2026-12-29T15:36:30",
@@ -1354,17 +1365,6 @@
         "datetime": "2026-12-01T10:48:54",
         "title": "NARAKA: BLADEPOINT Banned Players List December 1st",
         "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1850460853002899",
-        "author": "Yeeeeee",
-        "feed_label": "Community Announcements",
-        "is_patch": false,
-        "is_official": true,
-        "contents": "Dear players,NARAKA: BLADEPOINT is committed to creating a fair and healthy competitive environment. We have not only used new anti-cheat technologies, but also established special cheat-reporting rew"
-      },
-      {
-        "date": "2026-11-24",
-        "datetime": "2026-11-24T12:54:12",
-        "title": "NARAKA: BLADEPOINT Banned Players List November 24th",
-        "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1849827110446054",
         "author": "Yeeeeee",
         "feed_label": "Community Announcements",
         "is_patch": false,
@@ -1375,6 +1375,17 @@
     "patches": [],
     "announcements": [
       {
+        "date": "2026-12-30",
+        "datetime": "2026-12-30T03:12:31",
+        "title": "ALPENGLOW SEASON IS LIVE NOW! CHECK WHAT’S NEW THIS TIME",
+        "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463776708",
+        "author": "Misty",
+        "feed_label": "Community Announcements",
+        "is_patch": false,
+        "is_official": true,
+        "contents": "THE HERALD'S TRIAL UPDATE: LET'S TURN THE TIDEShifting Shadow Corruption turns the tide!New Mechanic 「Shifting Shadow Corruption」「Shifting Shadow Corruption」 may occur late in the match. When it does,"
+      },
+      {
         "date": "2026-12-29",
         "datetime": "2026-12-29T15:36:30",
         "title": "NARAKA: BLADEPOINT Update – December 30th, 2026",
@@ -1472,32 +1483,21 @@
         "is_patch": false,
         "is_official": true,
         "contents": "Dear players,NARAKA: BLADEPOINT is committed to creating a fair and healthy competitive environment. We have not only used new anti-cheat technologies, but also established special cheat-reporting rew"
-      },
-      {
-        "date": "2026-11-24",
-        "datetime": "2026-11-24T12:54:12",
-        "title": "NARAKA: BLADEPOINT Banned Players List November 24th",
-        "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1849827110446054",
-        "author": "Yeeeeee",
-        "feed_label": "Community Announcements",
-        "is_patch": false,
-        "is_official": true,
-        "contents": "Dear players,NARAKA: BLADEPOINT is committed to creating a fair and healthy competitive environment. We have not only used new anti-cheat technologies, but also established special cheat-reporting rew"
       }
     ],
     "latest": {
-      "date": "2026-12-29",
-      "datetime": "2026-12-29T15:36:30",
-      "title": "NARAKA: BLADEPOINT Update – December 30th, 2026",
-      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463775100",
-      "author": "Yeeeeee",
+      "date": "2026-12-30",
+      "datetime": "2026-12-30T03:12:31",
+      "title": "ALPENGLOW SEASON IS LIVE NOW! CHECK WHAT’S NEW THIS TIME",
+      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463776708",
+      "author": "Misty",
       "feed_label": "Community Announcements",
       "is_patch": false,
       "is_official": true,
-      "contents": "Dear players,The servers of NARAKA: BLADEPOINT will be suspended for maintenance from Dec. 29, 2026 at 23:00 (UTC) to Dec. 30, 2026 at 04:00 (UTC). We suggest all players quit the game in advance and "
+      "contents": "THE HERALD'S TRIAL UPDATE: LET'S TURN THE TIDEShifting Shadow Corruption turns the tide!New Mechanic 「Shifting Shadow Corruption」「Shifting Shadow Corruption」 may occur late in the match. When it does,"
     },
     "latest_patch": null,
-    "crawled_at": "2026-12-30T02:47:47.496058"
+    "crawled_at": "2026-12-31T02:35:26.668622"
   },
   "Dead by Daylight": {
     "appid": 381210,
@@ -1749,6 +1749,6 @@
       "is_official": true,
       "contents": "As the end of the year approaches, we wanted to leave you with one more Live Balance treat. Building on last week's changes, a combination of internal Killer data and your feedback (seriously, thank y"
     },
-    "crawled_at": "2026-12-30T02:47:48.709846"
+    "crawled_at": "2026-12-31T02:35:27.769825"
   }
 }
